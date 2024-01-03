@@ -1,0 +1,1 @@
+Welcome to the **Gravity Mix & Master** collaborative user manual!
