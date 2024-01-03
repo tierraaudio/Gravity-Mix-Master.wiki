@@ -103,15 +103,20 @@ This setup allows complete signal processing control and flexibility for multipl
 
 Parallel Mono allows using parallel compression, also known as New York Compression, in your mixes or right while you are tracking. Mono room mics can be enhanced with this technique. Use the first compressor with fast attack and fast release times with a ratio of 4:1 to bring up the sustain of the room. Then, heavily compress the signal immediately with the second compressor by bringing the threshold down with the ratio set to limiting and the attack and release set to their fastest settings. Finally, you can blend the crushed signal to taste by dialling back the blend knob of the second compressor and capturing the two different compressions from their independent outputs straight from the Gravity M&M.
 
-
 ## Channel Selection
-[To Write...]
+Except for the Stereo Operation Mode, whose L+R channels operate in sync, you can choose the channel by pressing the "L/MID/S1" and "R/SIDE/S2" buttons on the front panel of your Gravity M&M.
 
-## Solo
-[To Write...]
+In the case of the innovative "Serial Mono" and "Parallel Mono" operation modes, each channel is in fact a different stage (S1 and S2) of the compression or expansion process you are applying.
 
 ## Bypass
-[To Write...]
+The Bypass function allows you to ignore the compression or expansion parameters of the selected channel, while still transmitting the audio from that channel to the output.
+
+## Solo
+You can activate the "Solo" function of a channel (even in Stereo) by pressing and holding the corresponding channel button.
+
+The button will flash while in that mode.
+
+That is, this function "Mutes" the opposite channel.
 
 ## Parameter Linking
 You can link parameters in 3 different ways by pressing both channel selection buttons at the same time:
