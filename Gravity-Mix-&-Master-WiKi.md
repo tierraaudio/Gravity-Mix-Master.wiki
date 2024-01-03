@@ -104,165 +104,144 @@ Parallel Mono allows using parallel compression, also known as New York Compress
 # Functionality
 
 ## Threshold and Ratio
-The threshold and the ratio determine the amount of compression to be applied to the input signal. The threshold value marks the level the input signal needs to reach for the compressor to start working. Once the signal goes below the threshold, it won’t be compressed. The lower the threshold, the more the input signal will be compressed.
+The threshold and the ratio determine the amount of compression to be applied to the input signal.
 
-On the other hand, the compressor's ratio defines the amount of gain reduction to be applied by the compressor once the signal exceeds the Threshold value. Gravity Mix and Master offers eight ratios. Higher ratios produce a more compressed sound.
+The **threshold** value marks the level the input signal needs to reach for the compressor to start working. Once the signal goes below the threshold, it won’t be compressed. The lower the threshold, the more the input signal will be compressed.
 
-Thanks to TA Multi-Resolution technology (0.20, 0.25, 0.5, 1, 2, 4 and 5 dB per step), the seven levels of resolution allow us to fine-tune the threshold level. Use higher resolution values like 4 or 5 dB per step to find quickly the point at which the compressor will start working and then decrease its value to dial the perfect amount of signal triggering the compressor.
-Available Ratio Values
+On the other hand, the compressor's **ratio** defines the amount of gain reduction to be applied by the compressor once the signal exceeds the Threshold value. Gravity Mix and Master offers eight ratios. Higher ratios produce a more compressed sound.
 
-1.5:1
-2:1
-3:1
-4:1
-8:1
-10:1
-15:1
-Limiting
+Thanks to TIERRA AAudio **Multi-Resolution** technology (0.20, 0.25, 0.5, 1, 2, 4 and 5 dB per step), the seven levels of resolution allow us to fine-tune the threshold level. Use higher resolution values like 4 or 5 dB per step to find quickly the point at which the compressor will start working and then decrease its value to dial the perfect amount of signal triggering the compressor.
 
+**Available Ratio Values**
+1.5:1, 2:1, 3:1, 4:1, 8:1, 10:1, 15:1, Limiting
 
-When the ratio is set to Limiting, the ratio is effectively 20 to one, producing a limiting effect.
+When the ratio is set to Limiting, the ratio is effectively 20 to one (20:1), producing a limiting effect.
 
-The threshold may be affected or limited by other functionalities and controls (see the expander functionality).
-Attack and Release
+The threshold may be affected or limited by other functionalities and controls (see the **Expander** functionality).
+
+## Attack and Release
 The Attack knob sets the time that must elapse after the input signal reaches the Threshold level before compression is applied.
 
-The faster the attack , the quicker the compression is applied to signals above the threshold. Using this setting will tame the initial peaks of a sound and level it with the rest of the signal's envelope. This can be helpful to control guitar solos or basses to give a more consistent sound throughout the performance. Slower attack values allow a signal’s initial transient (for example, the thumb of a drum hit) to pass without compression, producing a punchier sound. Use slow settings between 1 and 3 when compressing drums to ensure your drum sound is not choked.
+**The faster the attack**, the quicker the compression is applied to signals above the threshold. Using this setting will tame the initial peaks of a sound and level it with the rest of the signal's envelope.
 
+This can be helpful to control guitar solos or basses to give a more consistent sound throughout the performance. 
 
-Attack positions
-1
-2
-3
-4
-5
-6
-7
-8
-time (msec)
-30
-20
-10
-3
-1
-0.4
-0.3
-0.1
+**Slower attack** values allow a signal’s initial transient (for example, the thumb of a drum hit) to pass without compression, producing a punchier sound.
 
+Use slow settings between 1 and 3 when compressing drums to ensure your drum sound is not choked.
 
-The Release sets the time the compressor will take to decrease its gain reduction after the input signal goes below the threshold. Together with the attack, this parameter can dramatically change the envelope of our sound source. By decreasing the release time, we can increase the sustain of any element in the mix, which can be helpful to bring the tail of a piano performance forward in the mix.
+**Attack positions:**
+1 (30 ms), 2 (20 ms), 3 (10 ms), 4 (3 ms), 5 (1 ms), 6 (0.4 ms), 7 (0.3 ms), and 8 (0.1 ms).
 
-Release positions
-1
-2
-3
-4
-5
-6
-7
-8
-time (sec)
-Auto
-1.8
-1.2
-0.6
-0.3
-0.2
-0.1
-0.06
+The **Release** sets the time the compressor will take to decrease its gain reduction after the input signal goes below the threshold. 
 
-Knee
-The Knee on a compressor refers to how smoothly or abruptly the compressor applies its gain reduction as the incoming audio signal gets closer to the threshold level. This unique feature developed by the Tierra Audio team allows users to personalise the unit's behaviour and how it reacts to the signal.
+Together with the attack, this parameter can dramatically change the envelope of our sound source. By decreasing the release time, we can increase the sustain of any element in the mix, which can be helpful to bring the tail of a piano performance forward in the mix.
+
+**Release positions:** 1 (AUTO), 2 (1.8 s), 3 (1.2 s), 4 (0.6 s), 5 (0.3 s), 6 (0.2 s), 7 (0.1 s), and 8 (0.06 s).
+
+## Knee
+The **Knee** on a compressor refers to how smoothly or abruptly the compressor applies its gain reduction as the incoming audio signal gets closer to the threshold level. This unique feature developed by the Tierra Audio team allows users to personalise the unit's behaviour and how it reacts to the signal.
 
 Changing this setting can dramatically alter the sound obtained by the compressor, similar to how an optical, valve or VCA compressor will react over the same material. The Knee on the Gravity M&M can be set to SOFT, MID, or HARD, a never-before-seen characteristic of a VCA compressor.
-Available Knee Values
 
-SOFT
-MEDIUM
-HARD (default)
-Provides a subtle transition into compression, resulting in a less pronounced effect
-In this setting, gain reduction starts slightly before the signal reaches the threshold
-Provides a more typical, sharp transition into compression. It does not affect signals that are below the threshold.
+**Available Knee Values:**
 
-Make-Up Gain
+* **SOFT**: Provides a subtle transition into compression, resulting in a less pronounced effect.
 
+* **MEDIUM**: In this setting, gain reduction starts slightly before the signal reaches the threshold
+
+* **HARD** (default): Provides a more typical, sharp transition into compression. It does not affect signals that are below the threshold.
+
+
+## Make-Up Gain
 Make-up gain compensates for the gain reduction applied by the compression. This creates the effect of the compressor making quiet things louder. Using makeup gain can be a creative decision to bring elements to the front of the mix, but it can also be the final step to create a consistent signal after the compression.
 
 The make-up gain might be optional if you want the compressor to control the material's peaks or louder passages. A good example is when compressing a bass performance where we want to bring down the more audible peaks but keep the overall level. Compressing room mics or drums, on the other hand, will benefit from adding gain once the signal is compressed to give them more presence in the mix.
 
-Blend
-Gravity M&M provides a Blend knob to balance the compressed and the source signals. The Blend knob facilitates parallel compression techniques without having to create additional routings. Tierra’s Audio dedicated signal curve study ensures no gain-loss of the signal occurs through the Blending process.
-Expander
+## Blend
+Gravity M&M provides a Blend knob to balance the compressed and the source signals. The Blend knob facilitates parallel compression techniques without having to create additional routings. TIERRA's Audio dedicated signal curve study ensures no gain-loss of the signal occurs through the Blending process.
+
+## Expander
 The Gravity M&M can also be turned into an expander, where the set ratio will increase any signal above the threshold. Engaging this mode will invert the ratio values and turn the Make-up knob into a Gain Reduction knob to compensate for any volume increase caused by the expander.
-In Use
-Combining the expander capabilities with the different operational modes opens up a wide range of setups beyond any regular compressor. It can be exciting when used with a Serial Mono or Parallel Mono mode with a compressor. In the first stage, the expander can help reduce background noise or unwanted low-level signals by attenuating signals below a certain threshold. This can help cleaning up vocals while boosting their signal before it reaches the compressor, allowing it to focus more on the details of the performance.
-Available Expander Ratios
 
-1:1.5
-1:2
-1:3
-1:4
-1:8
-1:10
-1:15
+### In Use
+Combining the expander capabilities with the different operational modes opens up a wide range of setups beyond any regular compressor.
+
+It can be exciting when used with a Serial Mono or Parallel Mono mode with a compressor. In the first stage, the expander can help reduce background noise or unwanted low-level signals by attenuating signals below a certain threshold. This can help cleaning up vocals while boosting their signal before it reaches the compressor, allowing it to focus more on the details of the performance.
+
+**Available Expander Ratios:** 1:1.5, 1:2, 1:3, 1:4, 1:8, 1:10, and 1:15.
 
 
-The expander is set at its lowest ratio by default for safety purposes.
-Stereo Side-Chain
-The Gravity Mix & Master features internal and external stereo side-chain capabilities, allowing precise control over how the compressors react.
+_**IMPORTANT**: The expander is set at its **lowest ratio** by default for safety purposes._
+
+## Stereo Side-Chain
+The Gravity Mix & Master features INTERNAL and EXTERNAL stereo side-chain capabilities, allowing precise control over how the compressors react.
 
 Users can select the side chain source between internal and external. Both external side-chain inputs are stereo through two TRS input jacks on the back of the unit.
 
-To engage the full-spectrum side chain capabilities with variable HPF, LPF, and Notch filters, navigate to the side chain menu on the front panel LCD or quickly access by pressing the SC Filter button.
+To engage the full-spectrum side chain capabilities with variable High Pass Filter (HPF), Low Pass Filter (LPF), and Notch Filters, navigate to the side chain menu on the front panel LCD or quickly access by pressing the **SC Filters** button.
 
-The HP and LP filters allow the selection of the frequency at which each filter will function between 25 Hz and 20 kHz. LP and HP filters are first-order (6dB/oct) filters and can be engaged simultaneously to create specific band-pass filters.
+The HP and LP filters allow the selection of the frequency at which each filter will function between 25 Hz and 20 kHz. LP and HP filters are first-order (6 dB/oct) filters and can be engaged simultaneously to create specific band-pass filters.
 
 The Notch filter, when engaged, deactivates the HP and LP filters automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 25 Hz and 20 kHz, the Q value of the notch and the negative gain applied to control how deep the notch would be.
-In Use
+
+### In Use
 Sidechain filters enable you to specify specific frequency ranges that trigger the compressor. This is particularly useful when you want the compressor to react to particular parts of the audio spectrum, such as the bass frequencies or the midrange, while leaving other frequencies relatively untouched. Using a sidechain filter, you can prevent the compressor from reacting to unwanted elements in the signal. For instance, in a mix, if the bass drum causes the overall mix to duck unnecessarily, you can apply a high-pass filter to the sidechain to prevent the compressor from responding to the low frequencies of the bass drum.
 
 Using sidechain filters creatively can result in unique effects. For instance, sidechain compression triggered by a filtered version of the primary signal can create rhythmic pumping or pulsating effects in electronic music or add a dynamic feel to a pad or synth. This can be obtained using a kick drum with a low-pass filter as the sidechain of the compressor.
 
 In mastering, sidechain filters can delicately control the compression across different frequency bands, enabling a more transparent and refined mastering process. In this case, the notch filter can be beneficial when the tracks’ low-end and high frequencies must be controlled to prevent them from being overwhelming or harsh.
-Display and Menus
+
+# Display and Menus
 The main window of the LCD shows the current setting of the Gravity M&M, and it gets updated with every change we make in the unit using the controllers.
 
 By turning on the rotary encoder, the LCD will display the Smart Ambience window, which shows important information about the unit's temperature, humidity, and atmospheric pressure.
 
 Pressing the rotary encoder will default open the Audio Menu of the Gravity M&M. From here, users can modify every compressor parameter. From the operational modes, VU metre, Parameter linking, presets or connectivity.
-VU metre Menu
+
+## VU Meter Menu
 The digital LED VU metre allows users to monitor the input, output, gain reduction and external side chain level thanks to its 10 LEDs per channel. You can choose between the different metre styles, Peak modes and Clip Hold times from the VU setting menu within the audio menu.
 
-Peak and Clip modes
+## Peak and Clip modes
 Clip Hold: maintains the clipping signal in the VU meter for the pre-defined time
 Sticky Clip: Make the clip indicator stay on when clipping occurs until the meter is cleared.
 Peak Hold: Make the peak indicator stay at its maximum value for the pre-defined time. This mode also includes clip hold.
 Sticky Peak: Make the peak indicator stay at its maximum value until the meter is cleared. This mode also includes the sticky clip.
-Parameter Linking
+
+## Parameter Linking
 You can link parameters in absolute, relative, and elastic ways. Absolute linking ensures that related parameters maintain a fixed relationship, relative linking allows for proportional adjustments, and elastic mode allows relative linking to go beyond the parameter’s value if the other linked control reaches its maximum or minimum value.
-Presets Templates
+
+## Presets Templates
 In this menu, you can create and manage A/B/C Fast Presets for different modes and save your own User Custom Presets for quick recall ability.
 
 Additionally, you can browse TA Factory Presets that are sorted based on genres, styles, instruments, and producer techniques. The TA Community enables you to exchange and discover presets from other users, while the TA Stage Templates assist you with live automation.
-Fast Presets
+
+## Fast Presets
 These three buttons provide quick access to pre-saved presets for quick recallability. Each fast preset will store the information on the last state of the compressor on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
-TA Smart Ambience
+
+# TIERRA Audio Smart Ambience
 Temperature changes how electrical components work, process and react to audio signals. Especially when discussing active components such as transistors, op-amps, or diodes. This can make any audio device sound utterly different from one day to another, reducing the ability to recall sessions using analogue equipment.
 
 In the case of the integrated circuit from the VCA used in the Gravity M&M, every degree change in temperature has a 0.33% gain variability. For Tierra Audio, sound fidelity is paramount. That’s why we created the TA Smart Ambience technology, which ensures the Gravity M&M operates accurately and repeatedly for improved sound accuracy in recalling sessions. Use the recommended operational temperature or set your own within the Smart Ambience menu.
-Connectivity
+
+# Connectivity
+
 The Gravity M&M offers a full range of connectivity and control options. The unit can be digitally controlled via USB, Bluetooth, ethernet or wifi.
 
 The dedicated plugin from Tierra Audio will allow you to control all the parameters in the Gravity M&M from the commodity of your DAW session and save presets in the compressor's and your computer's memory for backup purposes.
-Tierra Pulse
+
+# TIERRA Pulse
 This option allows the Gravity M&M to run an auto diagnostic and compare it to the factory parameters.
 
 The user will then be able to save this diagnosis and share it with the Tierra Audio technical support team for any troubleshooting needed.
-Technical Specifications
+
+# Technical Specifications
 Detailed technical specifications are provided to help you understand the capabilities and limitations of the Gravity Mix & Master VCA compressor.
-Warranty and Support
+
+# Warranty and Support
 Information about the warranty and support options for your Gravity Mix and Master is included in this section.
-Contact Information
+
+# Contact Information
 For further assistance or inquiries, please refer to the contact information provided in this manual.
 
 Thank you for choosing Tierra Audio. We hope this user manual helps you maximise this exceptional audio processing device.
