@@ -32,7 +32,7 @@ The blend of analogue electronics with modern digital control of the Gravity Mix
 # Controls
 The front panel of the Gravity Mix & Master offers comprehensive and intuitive controls for quick operation. 
 
-[FRONTAL IMAGE]
+[FRONT PANEL IMAGE]
 
 # Operation Modes
 The Gravity Mix & Master stereo compressor is a versatile tool in audio production, offering a spectrum of operational modes that empower engineers and producers to shape and control sound dynamics with precision and creativity.
@@ -102,6 +102,27 @@ Parallel Mono allows using parallel compression, also known as New York Compress
 
 
 # Functionality
+
+## Operation Mode
+You can select the current Operation Mode... [To Write...]
+
+## Channel Selection
+[To Write...]
+
+## Solo
+[To Write...]
+
+## Bypass
+[To Write...]
+
+## Parameter Linking
+You can link parameters in **Absolute**, **Relative**, and **Elastic** ways.
+
+Absolute linking ensures that related parameters maintain a fixed relationship.
+
+Relative linking allows for proportional adjustments.
+
+Elastic mode allows relative linking to go beyond the parameter’s value if the other linked control reaches its maximum or minimum value.
 
 ## Threshold and Ratio
 The threshold and the ratio determine the amount of compression to be applied to the input signal.
@@ -192,24 +213,14 @@ Using sidechain filters creatively can result in unique effects. For instance, s
 
 In mastering, sidechain filters can delicately control the compression across different frequency bands, enabling a more transparent and refined mastering process. In this case, the notch filter can be beneficial when the tracks’ low-end and high frequencies must be controlled to prevent them from being overwhelming or harsh.
 
-# Display and Menus
-The main window of the LCD shows the current setting of the Gravity M&M, and it gets updated with every change we make in the unit using the controllers.
-
-By turning on the rotary encoder, the LCD will display the Smart Ambience window, which shows important information about the unit's temperature, humidity, and atmospheric pressure.
-
-Pressing the rotary encoder will default open the Audio Menu of the Gravity M&M. From here, users can modify every compressor parameter. From the operational modes, VU metre, Parameter linking, presets or connectivity.
-
-## VU Meter Menu
+## VU Meter
 The digital LED VU metre allows users to monitor the input, output, gain reduction and external side chain level thanks to its 10 LEDs per channel. You can choose between the different metre styles, Peak modes and Clip Hold times from the VU setting menu within the audio menu.
 
 ## Peak and Clip modes
-Clip Hold: maintains the clipping signal in the VU meter for the pre-defined time
-Sticky Clip: Make the clip indicator stay on when clipping occurs until the meter is cleared.
-Peak Hold: Make the peak indicator stay at its maximum value for the pre-defined time. This mode also includes clip hold.
-Sticky Peak: Make the peak indicator stay at its maximum value until the meter is cleared. This mode also includes the sticky clip.
-
-## Parameter Linking
-You can link parameters in absolute, relative, and elastic ways. Absolute linking ensures that related parameters maintain a fixed relationship, relative linking allows for proportional adjustments, and elastic mode allows relative linking to go beyond the parameter’s value if the other linked control reaches its maximum or minimum value.
+**Clip Hold**: maintains the clipping signal in the VU meter for the pre-defined time
+**Sticky Clip**: Make the clip indicator stay on when clipping occurs until the meter is cleared.
+**Peak Hold**: Make the peak indicator stay at its maximum value for the pre-defined time. This mode also includes clip hold.
+**Sticky Peak**: Make the peak indicator stay at its maximum value until the meter is cleared. This mode also includes the sticky clip.
 
 ## Presets Templates
 In this menu, you can create and manage A/B/C Fast Presets for different modes and save your own User Custom Presets for quick recall ability.
@@ -218,6 +229,14 @@ Additionally, you can browse TA Factory Presets that are sorted based on genres,
 
 ## Fast Presets
 These three buttons provide quick access to pre-saved presets for quick recallability. Each fast preset will store the information on the last state of the compressor on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
+
+# Display and Menus
+The main window of the LCD shows the current setting of the Gravity M&M, and it gets updated with every change we make in the unit using the controllers.
+
+By turning on the rotary encoder, the LCD will display the Smart Ambience window, which shows important information about the unit's temperature, humidity, and atmospheric pressure.
+
+Pressing the rotary encoder will default open the Audio Menu of the Gravity M&M. From here, users can modify every compressor parameter. From the operational modes, VU metre, Parameter linking, presets or connectivity.
+
 
 # TIERRA Audio Smart Ambience
 Temperature changes how electrical components work, process and react to audio signals. Especially when discussing active components such as transistors, op-amps, or diodes. This can make any audio device sound utterly different from one day to another, reducing the ability to recall sessions using analogue equipment.
