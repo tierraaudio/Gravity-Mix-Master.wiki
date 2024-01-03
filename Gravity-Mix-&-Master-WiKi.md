@@ -34,12 +34,16 @@ The front panel of the Gravity Mix & Master offers comprehensive and intuitive c
 
 [FRONT PANEL IMAGE]
 
-# Operation Modes
+# Functionality
+
+## Operation Mode
 The Gravity Mix & Master stereo compressor is a versatile tool in audio production, offering a spectrum of operational modes that empower engineers and producers to shape and control sound dynamics with precision and creativity.
 
 Beyond its fundamental role in compression, this device presents five distinct operational modes: stereo, dual mono, serial mono, middle and sides, and parallel mono. Each mode offers unique functionalities, allowing for tailored manipulation of audio signals.
 
 Moreover, the compressor's capabilities extend beyond compression, doubling as an expander for stereo or individual channels, enhancing its versatility in audio processing.
+
+You can switch back and forth between the different operating modes by double clicking on the channel selection buttons.
 
 ## Stereo
 Classic stereo processing for your audio signals. It is the default mode of the Gravity M&M and provides independent and symmetric compression of the stereo signal with a shared parameter setup.
@@ -84,7 +88,6 @@ This mode is interesting during mastering when independent control over the bala
 ## Serial Mono
 This mode processes audio signals sequentially. The signal is taken from the left Input channel. It is then processed by the left compressor channel first and the right compressor afterwards. Finally, the output of the right compressor is internally routed to the Left Output channel.
 
-
 The right Input and Output paths are disengaged in this mode, but the External side-chain inputs can still be used for their specific compressors.
 
 ### In Use
@@ -101,11 +104,6 @@ This setup allows complete signal processing control and flexibility for multipl
 Parallel Mono allows using parallel compression, also known as New York Compression, in your mixes or right while you are tracking. Mono room mics can be enhanced with this technique. Use the first compressor with fast attack and fast release times with a ratio of 4:1 to bring up the sustain of the room. Then, heavily compress the signal immediately with the second compressor by bringing the threshold down with the ratio set to limiting and the attack and release set to their fastest settings. Finally, you can blend the crushed signal to taste by dialling back the blend knob of the second compressor and capturing the two different compressions from their independent outputs straight from the Gravity M&M.
 
 
-# Functionality
-
-## Operation Mode
-You can select the current Operation Mode... [To Write...]
-
 ## Channel Selection
 [To Write...]
 
@@ -116,13 +114,13 @@ You can select the current Operation Mode... [To Write...]
 [To Write...]
 
 ## Parameter Linking
-You can link parameters in **Absolute**, **Relative**, and **Elastic** ways.
+You can link parameters in 3 different ways by pressing both channel selection buttons at the same time:
 
-Absolute linking ensures that related parameters maintain a fixed relationship.
+* **Absolute** linking ensures that related parameters maintain a fixed relationship.
 
-Relative linking allows for proportional adjustments.
+* **Relative** linking allows for proportional adjustments.
 
-Elastic mode allows relative linking to go beyond the parameter’s value if the other linked control reaches its maximum or minimum value.
+* **Elastic** mode allows relative linking to go beyond the parameter’s value if the other linked control reaches its maximum or minimum value.
 
 ## Threshold and Ratio
 The threshold and the ratio determine the amount of compression to be applied to the input signal.
@@ -131,7 +129,7 @@ The **threshold** value marks the level the input signal needs to reach for the 
 
 On the other hand, the compressor's **ratio** defines the amount of gain reduction to be applied by the compressor once the signal exceeds the Threshold value. Gravity Mix and Master offers eight ratios. Higher ratios produce a more compressed sound.
 
-Thanks to TIERRA AAudio **Multi-Resolution** technology (0.20, 0.25, 0.5, 1, 2, 4 and 5 dB per step), the seven levels of resolution allow us to fine-tune the threshold level. Use higher resolution values like 4 or 5 dB per step to find quickly the point at which the compressor will start working and then decrease its value to dial the perfect amount of signal triggering the compressor.
+Thanks to TIERRA Audio **Multi-Resolution** technology (0.20, 0.25, 0.5, 1, 2, 4 and 5 dB per step), the seven levels of resolution allow us to fine-tune the threshold level. Use higher resolution values like 4 or 5 dB per step to find quickly the point at which the compressor will start working and then decrease its value to dial the perfect amount of signal triggering the compressor.
 
 **Available Ratio Values**
 1.5:1, 2:1, 3:1, 4:1, 8:1, 10:1, 15:1, Limiting
@@ -173,7 +171,6 @@ Changing this setting can dramatically alter the sound obtained by the compresso
 
 * **HARD** (default): Provides a more typical, sharp transition into compression. It does not affect signals that are below the threshold.
 
-
 ## Make-Up Gain
 Make-up gain compensates for the gain reduction applied by the compression. This creates the effect of the compressor making quiet things louder. Using makeup gain can be a creative decision to bring elements to the front of the mix, but it can also be the final step to create a consistent signal after the compression.
 
@@ -182,18 +179,19 @@ The make-up gain might be optional if you want the compressor to control the mat
 ## Blend
 Gravity M&M provides a Blend knob to balance the compressed and the source signals. The Blend knob facilitates parallel compression techniques without having to create additional routings. TIERRA's Audio dedicated signal curve study ensures no gain-loss of the signal occurs through the Blending process.
 
+Thanks to TIERRA Audio **Multi-Resolution** technology (1%, 2%, 5%, 10%, and 20% per step), the five levels of resolution allow us to fine-tune the blend level from DRY (0%) to WET (100%).
+
 ## Expander
 The Gravity M&M can also be turned into an expander, where the set ratio will increase any signal above the threshold. Engaging this mode will invert the ratio values and turn the Make-up knob into a Gain Reduction knob to compensate for any volume increase caused by the expander.
+
+**Available Expander Ratios:** 1:1.5, 1:2, 1:3, 1:4, 1:8, 1:10, and 1:15.
+
+_**IMPORTANT**: The expander is set at its **lowest ratio** by default for safety purposes._
 
 ### In Use
 Combining the expander capabilities with the different operational modes opens up a wide range of setups beyond any regular compressor.
 
 It can be exciting when used with a Serial Mono or Parallel Mono mode with a compressor. In the first stage, the expander can help reduce background noise or unwanted low-level signals by attenuating signals below a certain threshold. This can help cleaning up vocals while boosting their signal before it reaches the compressor, allowing it to focus more on the details of the performance.
-
-**Available Expander Ratios:** 1:1.5, 1:2, 1:3, 1:4, 1:8, 1:10, and 1:15.
-
-
-_**IMPORTANT**: The expander is set at its **lowest ratio** by default for safety purposes._
 
 ## Stereo Side-Chain
 The Gravity Mix & Master features INTERNAL and EXTERNAL stereo side-chain capabilities, allowing precise control over how the compressors react.
@@ -222,13 +220,21 @@ The digital LED VU metre allows users to monitor the input, output, gain reducti
 **Peak Hold**: Make the peak indicator stay at its maximum value for the pre-defined time. This mode also includes clip hold.
 **Sticky Peak**: Make the peak indicator stay at its maximum value until the meter is cleared. This mode also includes the sticky clip.
 
-## Presets Templates
+## Fast Presets
+These three A/B/C buttons provide quick access to pre-saved presets for quick recallability. Each fast preset will store the information on the last state of the compressor on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
+
+Also, if you do not have any Fast Preset selected, you are actually using a fourth Fast Preset within the Operation Mode and the selected Channel.
+
+So, at any given time you can have 4 active presets for each Operation Mode of each channel, except in stereo mode which logically you cannot choose between one channel's preset and another, so at any given time you have 19 presets ready to be used and copied to each other.
+
+These 19 configurations remain in memory even with the equipment turned off and disconnected from the power supply.
+
+## Presets Templates (not available in v1)
 In this menu, you can create and manage A/B/C Fast Presets for different modes and save your own User Custom Presets for quick recall ability.
 
-Additionally, you can browse TA Factory Presets that are sorted based on genres, styles, instruments, and producer techniques. The TA Community enables you to exchange and discover presets from other users, while the TA Stage Templates assist you with live automation.
+Additionally, you can browse TIERRA Audio Factory Presets that are sorted based on genres, styles, instruments, and producer techniques. 
 
-## Fast Presets
-These three buttons provide quick access to pre-saved presets for quick recallability. Each fast preset will store the information on the last state of the compressor on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
+The TIERRA Audio Community enables you to exchange and discover presets from other users, while the TIERRA Audio Stage Templates assist you with live automation.
 
 # Display and Menus
 The main window of the LCD shows the current setting of the Gravity M&M, and it gets updated with every change we make in the unit using the controllers.
