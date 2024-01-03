@@ -1,3 +1,5 @@
-Welcome to the Gravity-Mix-Master wiki!
+# Gravity Mix & Master
 
-* Collaborative Gravity Mix & Master User Manual
+Welcome to the **Gravity Mix & Master** wiki!
+
+* [Collaborative Gravity Mix & Master User Manual](https://github.com/tierraaudio/Gravity-Mix-Master/wiki/Collaborative-Gravity-Mix-&-Master-User-Manual)
