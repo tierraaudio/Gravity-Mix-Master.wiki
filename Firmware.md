@@ -1,20 +1,3 @@
-# ¿Que es el 'Firmware' de Gravity Mix & Master?
-El firmware es un tipo de software que proporciona instrucciones de bajo nivel para el hardware digital de Gravity Mix & Master. Se encuentra almacenado en la memoria del dispositivo y se encarga de controlar operaciones como la lectura de los botones y los potenciómetros, la iluminación de LEDs, el control de la pantalla, la lectura de los diferentes sensores ambientales, la gestión de los sistemas de alimentación eléctrica, el análisis en tiempo real del audio del equipo para la generación de los vúmetros, y la gestión de las comunicaciones cableadas (Ethernet, USB) e inalámbricas (WiFi, Bluetooth), así como la seguridad, y la calibración y monitorización de diversos parámetros de audio.
-
-El firmware en ningún momento realiza un procesamiento digital de la señal analógica de audio para manipular de forma alguna las operaciones de compresión y expansión de Gravity Mix & Master. Es decir, es un equipo con un path de audio 100% analógico.
-
-Nuestro firmware está desarrollado en un lenguaje de programación llamado C/C++, y ha sido desarrollado por TIERRA Audio junto a Singular Things durante más de 3 años.
-
-## Open API
-Aunque el código fuente de nuestro firmware es privado, estamos desarrollando una API de programación gratuita basada en estándares abiertos para que cualquier persona pueda ampliar y adaptar la funcionalidad de Gravity Mix & Master en base a sus necesidades particulares.
-
-Su especificación completa de esta API será liberada durante el primer semestre de 2024.
-
-## Política de liberación de versiones
-Con el objetivo de mantener un firmware robusto tras cada actualización, trabajamos con iteraciones cortas de entre 2-3 semanas en las que desarrollamos un conjunto acotado de mejoras sobre la versión existente, además de solucionar posibles disfunciones reportadas.
-
-Aunque tenemos grandes ideas en nuestro pipeline, seleccionamos muy bien cuáles serán las siguientes funcionalidades a desarrollar en base a los siguientes criterios:
-
 # What is Gravity Mix & Master firmware?
 Firmware is a type of software that provides low-level instructions for the Gravity Mix & Master digital hardware. It is stored in the device's memory and is responsible for controlling operations such as knob and potentiometer readout, LED illumination, display control, reading of the various environmental sensors, management of the power supply systems, real-time analysis of the device's audio for vumeter generation, and management of wired (Ethernet, USB) and wireless (WiFi, Bluetooth) communications, as well as security, and calibration and monitoring of various audio parameters.
 
@@ -50,5 +33,3 @@ Although we have great ideas in our pipeline, we select very carefully what will
 
 
 ## Other planned features
-
-
