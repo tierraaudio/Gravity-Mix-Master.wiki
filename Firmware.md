@@ -10,20 +10,45 @@ Aunque el código fuente de nuestro firmware es privado, estamos desarrollando u
 
 Su especificación completa de esta API será liberada durante el primer semestre de 2024.
 
-## Nuestra política de liberación de versiones
-Trabajamos mediante iteraciones
+## Política de liberación de versiones
+Con el objetivo de mantener un firmware robusto tras cada actualización, trabajamos con iteraciones cortas de entre 2-3 semanas en las que desarrollamos un conjunto acotado de mejoras sobre la versión existente, además de solucionar posibles disfunciones reportadas.
 
-# Versiones disponibles
+Aunque tenemos grandes ideas en nuestro pipeline, seleccionamos muy bien cuáles serán las siguientes funcionalidades a desarrollar en base a los siguientes criterios:
 
-## Version 0.3
+# What is Gravity Mix & Master firmware?
+Firmware is a type of software that provides low-level instructions for the Gravity Mix & Master digital hardware. It is stored in the device's memory and is responsible for controlling operations such as knob and potentiometer readout, LED illumination, display control, reading of the various environmental sensors, management of the power supply systems, real-time analysis of the device's audio for vumeter generation, and management of wired (Ethernet, USB) and wireless (WiFi, Bluetooth) communications, as well as security, and calibration and monitoring of various audio parameters.
 
-## Version 0.2
+At no time does the firmware perform digital processing of the analog audio signal to manipulate in any way the compression and expansion operations of Gravity Mix & Master. In other words, it is a 100% analog audio path.
 
-## Version 0.1 - 2022/Jan/12
+Our firmware is developed in a programming language called C/C++, and has been developed by TIERRA Audio together with Singular Things for more than 3 years.
 
-# Próximas funcionalidades planificadas
+## Open API
+Although the source code of our firmware is private, we are developing a free programming API based on open standards so that anyone can extend and adapt the functionality of Gravity Mix & Master based on their particular needs.
 
-# Otras funcionalidades previstas
+Its full specification of this API will be released during the first half of 2024.
 
+## Version release policy
+In order to maintain a robust firmware after each update, we work with short iterations of between 2-3 weeks in which we develop a bounded set of improvements over the existing version, in addition to fixing possible reported dysfunctions.
+
+Although we have great ideas in our pipeline, we select very carefully what will be the next features to be developed based on the following criteria:
+
+1. **Stability**: we prioritize any bugfix or improvement that makes the firmware "a more stable place to live in". No functionality will be released that has not been previously validated by our private community of professional users and influencers.
+
+2. **Productivity**: we prioritize those features that have a real tangible impact on the music production processes of Gravity Mix & Master users, favoring their productivity through automation and an optimized user experience.
+
+3. **Communications**: being able to connect to Gravity Mix & Master through multiple technologies in parallel is brutal, but we will always prioritize the completeness and stability of the functionalities so that we will not work on a new connectivity until the previous one is fully stable, following the order "Ethernet --> WiFi --> USB --> Bluetooth".
+
+4. **Fireworks**: we love them, but they will always be at the bottom of any prioritized list of improvements.
+
+# Versions available
+
+## Version 1 (2024/01/12)
+
+
+
+# Upcoming features planned
+
+
+## Other planned features
 
 
