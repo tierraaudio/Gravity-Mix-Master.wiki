@@ -25,9 +25,9 @@ Although we have great ideas in our pipeline, we select very carefully what will
 
 # Releases
 
-## Version 1 (2024/01/12)
+## Version 1 (January 2024)
 
-### Controls
+### Basic functionality
 * Operation Modes available (Stereo, Dual Mono, Mid/Side, Serial Mono, and Parallel Mono) from front panel.
 * Channel selection from front panel.
 * Channel linking in 'Absolute' mode from front panel.
@@ -51,29 +51,44 @@ Although we have great ideas in our pipeline, we select very carefully what will
 * HPF: On/Off/Frequency.
 * LPF: On/Off/Frequency.
 * Notch: On/Off/Frequency + Q + Gain.
+* Gain reduction VU meter.
+* Input VU meter.
+* Output VU meter.
+* External SC VU meter.
+* 'Clear peak' from front panel (VU meter).
+* RGB status LED.
+* Menu configuration for VU meter parameters (mode, retention time, etc).
+* Real-time clock (synced over Internet).
 
 ### Communications
-* Firmware Update from Internet (through Ethernet connectivity).
-* DHCP client (Ethernet).
+* Ethernet connectivity (DHCP).
+* Firmware updates over Internet (Ethernet).
 * Automatic network discovering service (mDNS over Ethernet).
-* First version of the protocol for DAW plugin sync.
+* First version of the protocol for DAW plugin remote control and recall.
 
 ### Smart Ambience
+* Real-time monitoring of audio board power rail voltages.
 * Automatic brightness of front panel according to ambient light.
-* Auto
-
+* Real-time audio board temperature monitoring (L+R channels).
+* Self-heating of the audio board based on goal temperature.
+* Real-time CPU board temperature monitoring.
+* Real-time device board humidity and pressure monitoring.
+* Status of the frequency response at each start-up.
 
 # Upcoming features planned
-* WiFi connectivity.
-* DHCP client (WiFi).
-* Automatic network discovering service (mDNS over WiFi).
-* Firmware Update from Internet (through WiFi connectivity).
 * Channel linking in 'Relative' and 'Elastic' modes.
 * Quick Copy/Save/Load/Reset of 'Fast Presets' from front panel.
+* WiFi connectivity (DHCP).
+* Automatic network discovering service (mDNS over WiFi).
+* Automations programmed through the DAW plugin.
+* Firmware updates over Internet (WiFi).
 * Factory Presets by genres, producers, instruments, mixing, mastering, etc.
 * Custom Presets with name.
-* 
 
 ## Other planned features
-* Community Presets
-* 
+* Ethernet connectivity (Static IP).
+* WiFi connectivity (Static IP).
+* USB connectivity.
+* Community Presets.
+* Stage templates.
+* Bluetooth connectivity.
