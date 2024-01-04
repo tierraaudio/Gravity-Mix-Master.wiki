@@ -1,4 +1,4 @@
-Welcome to the Gravity Mix & Master wiki!
+Welcome to the **Gravity Mix & Master** wiki!
 
 1. [GMM Firmware](https://github.com/tierraaudio/Gravity-Mix-Master/wiki/Firmware)
      * [Releases](https://github.com/tierraaudio/Gravity-Mix-Master/wiki/Firmware#versions-available)
