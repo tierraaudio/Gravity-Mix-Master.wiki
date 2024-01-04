@@ -27,6 +27,7 @@ Although we have great ideas in our pipeline, we select very carefully what will
 
 ## Version 1 (2024/01/12)
 
+### Controls
 * Operation Modes available (Stereo, Dual Mono, Mid/Side, Serial Mono, and Parallel Mono) from front panel.
 * Channel selection from front panel.
 * Channel linking in 'Absolute' mode from front panel.
@@ -44,12 +45,35 @@ Although we have great ideas in our pipeline, we select very carefully what will
 * 'Solo' current channel from front panel.
 * 'Fast Presets' (None/A/B/C) selection from front panel for each Operation Mode + Channel.
 * Quick automatic storage of 'Fast Presets'.
-* 
+* Side-Chain Filters screen accesible from front panel.
+* SC source selection: LINE IN | EXTERNAL.
+* SC filters bypass through long press from front button.
+* HPF: On/Off/Frequency.
+* LPF: On/Off/Frequency.
+* Notch: On/Off/Frequency + Q + Gain.
+
+### Communications
+* Firmware Update from Internet (through Ethernet connectivity).
+* DHCP client (Ethernet).
+* Automatic network discovering service (mDNS over Ethernet).
+* First version of the protocol for DAW plugin sync.
+
+### Smart Ambience
+* Automatic brightness of front panel according to ambient light.
+* Auto
+
 
 # Upcoming features planned
+* WiFi connectivity.
+* DHCP client (WiFi).
+* Automatic network discovering service (mDNS over WiFi).
+* Firmware Update from Internet (through WiFi connectivity).
 * Channel linking in 'Relative' and 'Elastic' modes.
 * Quick Copy/Save/Load/Reset of 'Fast Presets' from front panel.
+* Factory Presets by genres, producers, instruments, mixing, mastering, etc.
 * Custom Presets with name.
 * 
 
 ## Other planned features
+* Community Presets
+* 
