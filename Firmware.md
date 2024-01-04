@@ -3,7 +3,7 @@ Firmware is a type of software that provides low-level instructions for the Grav
 
 At no time does the firmware perform digital processing of the analog audio signal to manipulate in any way the compression and expansion operations of Gravity Mix & Master. In other words, it is a 100% analog audio path.
 
-Our firmware is developed in a programming language called C/C++, and has been developed by TIERRA Audio together with Singular Things for more than 3 years.
+Our firmware is developed in a programming language called C/C++, and has been developed by [TIERRA Audio](https://tierra.audio) together with [Singular Things](https://singularthings.io) for more than 3 years.
 
 ## Open API
 Although the source code of our firmware is private, we are developing a free programming API based on open standards so that anyone can extend and adapt the functionality of Gravity Mix & Master based on their particular needs.
