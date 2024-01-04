@@ -27,9 +27,29 @@ Although we have great ideas in our pipeline, we select very carefully what will
 
 ## Version 1 (2024/01/12)
 
-
+* Operation Modes available (Stereo, Dual Mono, Mid/Side, Serial Mono, and Parallel Mono) from front panel.
+* Channel selection from front panel.
+* Channel linking in 'Absolute' mode from front panel.
+* Full 'Threshold' control from front panel.
+* Multi-resolution for 'Threshold' parameter.
+* Full 'Attack' control from front panel.
+* Full 'Release' control from front panel.
+* Full 'Ratio' control from front panel.
+* Full 'Knee' control from front panel.
+* Full 'Make-Up' control from front panel.
+* Multi-resolution for 'Make-Up' parameter.
+* Full 'Blend' control from front panel.
+* Multi-resolution for 'Blend' parameter.
+* 'Bypass' current channel from front panel.
+* 'Solo' current channel from front panel.
+* 'Fast Presets' (None/A/B/C) selection from front panel for each Operation Mode + Channel.
+* Quick automatic storage of 'Fast Presets'.
+* 
 
 # Upcoming features planned
-
+* Channel linking in 'Relative' and 'Elastic' modes.
+* Quick Copy/Save/Load/Reset of 'Fast Presets' from front panel.
+* Custom Presets with name.
+* 
 
 ## Other planned features
