@@ -36,6 +36,8 @@ Although we have great ideas in our pipeline, we select very carefully what will
 * Full 'Attack' control from front panel.
 * Full 'Release' control from front panel.
 * Full 'Ratio' control from front panel.
+* 'Compressor/Expander' mode selection from front panel.
+* Full 'Expander Ratio' control from front panel.
 * Full 'Knee' control from front panel.
 * Full 'Make-Up' control from front panel.
 * Multi-resolution for 'Make-Up' parameter.
@@ -59,6 +61,7 @@ Although we have great ideas in our pipeline, we select very carefully what will
 * RGB status LED.
 * Menu configuration for VU meter parameters (mode, retention time, etc).
 * Real-time clock (synced over Internet).
+* Switch On/Off device (main control long press).
 
 ### Communications
 * Ethernet connectivity (DHCP).
