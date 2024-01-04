@@ -23,7 +23,7 @@ Although we have great ideas in our pipeline, we select very carefully what will
 
 4. **Fireworks**: we love them, but they will always be at the bottom of any prioritized list of improvements.
 
-# Versions available
+# Releases
 
 ## Version 1 (2024/01/12)
 
