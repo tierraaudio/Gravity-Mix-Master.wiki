@@ -207,9 +207,11 @@ To engage the full-spectrum side chain capabilities with variable High Pass Filt
 
 The HPF and LPF allow the selection of the frequency at which each filter will function between 24 Hz and 20 kHz. HPF and LPF are first-order filters (-6 dB/oct) and can be engaged simultaneously to create specific band-pass filters (BPF = HPF + LPF).
 
-The Notch filter, when engaged, deactivates HPF and LPF automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 120 Hz and 4.15 kHz, the Q value of the notch and the negative Gain applied to control how deep the Notch would be.
+The Notch filter, when engaged, deactivates HPF and LPF automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 120 Hz and 4.15 kHz, the Q value of the notch, and the negative Gain applied to control how deep the Notch would be.
 
 The Q value is calculated with the formula 'Q = f / (f2 - f1)', where 'f' is the Notch central frequency, 'f2' is the right frequency of the bell (at -3 dB), and 'f1' is the left frequency of the bell (also at -3 dB).
+
+The Gain value goes from 0.0 dB to -45.0 dB.
 
 ### In Use
 Sidechain filters enable you to specify specific frequency ranges that trigger the compressor. This is particularly useful when you want the compressor to react to particular parts of the audio spectrum, such as the bass frequencies or the midrange, while leaving other frequencies relatively untouched. Using a sidechain filter, you can prevent the compressor from reacting to unwanted elements in the signal. For instance, in a mix, if the bass drum causes the overall mix to duck unnecessarily, you can apply a high-pass filter to the sidechain to prevent the compressor from responding to the low frequencies of the bass drum.
