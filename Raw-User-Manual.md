@@ -3,7 +3,7 @@ Thank you for choosing the TIERRA Audio Gravity Mix & Master, a cutting-edge ana
 Additionally, it will also cover the control menus and the connectivity options of this exceptional unit.
 
 # Introduction
-The Gravity Mix & Master is a versatile analogue audio processing unit with many features that elevate your audio production experience. It offers state-of-the-art tools and significant innovations to improve your mixing and mastering workflow.
+The Gravity Mix & Master is a versatile analogue audio processing unit with many features that elevate your audio production experience. It offers state-of-the-art tools and significant innovations to improve your recording, mixing, and mastering workflows.
 
 The Gravity Mix & Master is a fully analogue audio stereo compressor/expansor with digital control. While you can have hands-on experience and set up the unit using its onboard controllers, every parameter can be stored, saved and recalled for future sessions, allowing complete flexibility and a fast-paced workflow.
 
