@@ -3,13 +3,13 @@ Thank you for choosing the TIERRA Audio Gravity Mix & Master, a cutting-edge ana
 Additionally, it will also cover the control menus and the connectivity options of this exceptional unit.
 
 # Introduction
-The Gravity Mix & Master stereo VCA compressor is a versatile analogue audio processing unit with many features that elevate your audio production experience. It offers state-of-the-art tools and significant innovations to improve your mixing and mastering workflow.
+The Gravity Mix & Master is a versatile analogue audio processing unit with many features that elevate your audio production experience. It offers state-of-the-art tools and significant innovations to improve your mixing and mastering workflow.
 
-The Gravity Mix & Master is a fully analogue audio stereo compressor with digital control. While you can have hands-on experience and set up the compressor using its onboard controllers, every parameter can be stored, saved and recalled for future sessions, allowing complete flexibility and a fast-paced workflow.
+The Gravity Mix & Master is a fully analogue audio stereo compressor/expansor with digital control. While you can have hands-on experience and set up the unit using its onboard controllers, every parameter can be stored, saved and recalled for future sessions, allowing complete flexibility and a fast-paced workflow.
 
 Beyond compression, the new Gravity Mix & Master unlocks additional features and possibilities. Utilise sidechain capabilities, implement expansion for enhanced dynamic range and explore diverse routing options to suit your unique production needs—everything with no gain-loss on any step of the processing chain.
 
-Providing exceptional sound quality, a user-friendly interface, and a wide range of operation modes to suit your needs, the Gravity Mix & Master stereo compressor will take your mixes and productions to a higher level.
+Providing exceptional sound quality, a user-friendly interface, and a wide range of operation modes to suit your needs, the Gravity Mix & Master will take your mixes and productions to a higher level.
 
 ## Analog Sound Architecture
 Our device boasts a full analogue audio path with premium electronics manufactured in Madrid, guaranteeing exceptional sound quality. The Gravity Mix and Master is a fusion of modern analogue circuitry design and innovative digital technology, delivering a new pinnacle of audio processing excellence. Imparting a distinct character and warmth to audio signals, the two symmetric, independent VCA compressor channels from the Gravity M&M add depth and richness to the sound sought in music production.
