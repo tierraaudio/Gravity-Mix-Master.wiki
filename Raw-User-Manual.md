@@ -205,7 +205,7 @@ Users can select the side chain source between internal and external. Both exter
 
 To engage the full-spectrum side chain capabilities with variable High Pass Filter (HPF), Low Pass Filter (LPF), Band Pass Filter (BPF), and Notch Filters, navigate to the side chain menu on the front panel LCD or quickly access by pressing the **SC Filters** button.
 
-The HPF and LPF allow the selection of the frequency at which each filter will function between 24 Hz and 20 kHz. LPF and HPF are first-order (6 dB/oct) filters and can be engaged simultaneously to create specific band-pass filters (BPF).
+The HPF and LPF allow the selection of the frequency at which each filter will function between 24 Hz and 20 kHz. HPF and LPF are first-order filters (-6 dB/oct) and can be engaged simultaneously to create specific band-pass filters (BPF = HPF + LPF).
 
 The Notch filter, when engaged, deactivates HPF and LPF automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 120 Hz and 4.15 kHz, the Q value of the notch and the negative Gain applied to control how deep the Notch would be.
 
