@@ -198,16 +198,16 @@ Combining the expander capabilities with the different operational modes opens u
 
 It can be exciting when used with a Serial Mono or Parallel Mono mode with a compressor. In the first stage, the expander can help reduce background noise or unwanted low-level signals by attenuating signals below a certain threshold. This can help cleaning up vocals while boosting their signal before it reaches the compressor, allowing it to focus more on the details of the performance.
 
-## Stereo Side-Chain
+## Stereo Side-Chain & Filters
 The Gravity Mix & Master features INTERNAL and EXTERNAL stereo side-chain capabilities, allowing precise control over how the compressors react.
 
 Users can select the side chain source between internal and external. Both external side-chain inputs are stereo through two TRS input jacks on the back of the unit.
 
-To engage the full-spectrum side chain capabilities with variable High Pass Filter (HPF), Low Pass Filter (LPF), and Notch Filters, navigate to the side chain menu on the front panel LCD or quickly access by pressing the **SC Filters** button.
+To engage the full-spectrum side chain capabilities with variable High Pass Filter (HPF), Low Pass Filter (LPF), Band Pass Filter (BPF), and Notch Filters, navigate to the side chain menu on the front panel LCD or quickly access by pressing the **SC Filters** button.
 
-The HP and LP filters allow the selection of the frequency at which each filter will function between 25 Hz and 20 kHz. LP and HP filters are first-order (6 dB/oct) filters and can be engaged simultaneously to create specific band-pass filters.
+The HPF and LPF allow the selection of the frequency at which each filter will function between 24 Hz and 20 kHz. LPF and HPF are first-order (6 dB/oct) filters and can be engaged simultaneously to create specific band-pass filters (BPF).
 
-The Notch filter, when engaged, deactivates the HP and LP filters automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 25 Hz and 20 kHz, the Q value of the notch and the negative gain applied to control how deep the notch would be.
+The Notch filter, when engaged, deactivates HPF and LPF automatically. Using the Menu Navigation knob, you can change the centre frequency of the Notch filter with values between 120 Hz and 4.15 kHz, (with a Q of 1.5 decade of size), the Q value of the notch and the negative Gain applied to control how deep the Notch would be.
 
 ### In Use
 Sidechain filters enable you to specify specific frequency ranges that trigger the compressor. This is particularly useful when you want the compressor to react to particular parts of the audio spectrum, such as the bass frequencies or the midrange, while leaving other frequencies relatively untouched. Using a sidechain filter, you can prevent the compressor from reacting to unwanted elements in the signal. For instance, in a mix, if the bass drum causes the overall mix to duck unnecessarily, you can apply a high-pass filter to the sidechain to prevent the compressor from responding to the low frequencies of the bass drum.
