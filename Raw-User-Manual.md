@@ -29,10 +29,10 @@ The Gravity M&M also offers DAW control thanks to its free AU, AAX, and VST3 plu
 
 The blend of analogue electronics with modern digital control of the Gravity Mix & Master provides the best of both worlds, combining the charm of analogue sound with the convenience and precision of digital control—a synergy many producers and engineers find incredibly valuable in their creative endeavours.
 
-# Controls
-The front panel of the Gravity Mix & Master offers comprehensive and intuitive controls for quick operation. 
+# Front View
+The front panel of the Gravity Mix & Master offers comprehensive and intuitive controls for quick operation.
 
-[FRONT PANEL IMAGE]
+![](https://github.com/tierraaudio/Gravity-Mix-Master/blob/main/Gravity_MM_Front.jpg)
 
 # Functionality
 
