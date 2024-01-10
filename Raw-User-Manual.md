@@ -74,14 +74,14 @@ In the case of the bass, set the ratio to limiting (position 8)  with a fast att
 Dual mono can also be used in mastering when using two separate compressors (one for each channel) with slightly different settings. This technique allows for more precise control over the dynamics of each channel, helping fine-tune and even widen up the stereo image.  Select a ratio of 1.5:1, an attack time of thirty milliseconds (position 1) and a release time of 0.1 seconds (position 7). Dial in 1 or 2 dB of gain reduction on each compressor by reducing each threshold independently.
 
 ## Mid/Side
-It allows you to compress the mid and side components separately.
+It allows you to compress/expand the Mid and Side components separately.
 
-In this mode, the input and output signals are processed by a Mid/Side encoder and decoder matrix. Once the encoder matrix processes the signal, the middle material is sent to the left compressor channel and the side component to the right channel, where both can be processed independently. Once the compression is done, the signal is decoded back to stereo through the matrix and sent to the respective line outputs.
+In this mode, the input and output signals are processed by a Mid/Side encoder and decoder matrix. Once the encoder matrix processes the signal, the middle material is sent to the left Gravity M&M channel and the side component to the right channel, where both can be processed independently. Once the compression/expansion is done, the signal is decoded back to stereo through the matrix and sent to the respective line outputs.
 
-In this mode, you can audition the mid or side information independently by muting the output of each channel via long pressing the Bypass button.
+In this mode, you can audition the Mid or Side information independently by soloing each channel each channel or via long pressing the Bypass button.
 
 ### In Use
-The mid-side mode allows separate processing of the mid (mono) and side (stereo) information within a stereo signal. Applying compression to the sides can help enhance the stereo width without affecting the centre elements, giving a wider and more spacious sound. This can be especially helpful when applied to effects tracks such as reverbs or delays. Compress the mid-channel of the reverb using the main vocals as an external sidechain. Doing this will create space for the vocals in the centre of the mix while creating a blooming effect at the end of the words.
+The mid-side mode allows separate processing of the Mid (Mono) and Side (Stereo) information within a stereo signal. Applying compression to the sides can help enhance the stereo width without affecting the centre elements, giving a wider and more spacious sound. This can be especially helpful when applied to effects tracks such as reverbs or delays. Compress the mid-channel of the reverb using the main vocals as an external sidechain. Doing this will create space for the vocals in the centre of the mix while creating a blooming effect at the end of the words.
 
 This mode is interesting during mastering when independent control over the balance of the track needs to be adjusted. Compressing only the mid (centre) channel with a ratio of 4:1, 10 msec attack time (position 3) and auto release (position 1), you can control the dynamics of vocals, bass, and other centrally positioned elements without altering the stereo width making them sound tighter.
 
@@ -230,13 +230,15 @@ The digital LED VU metre allows users to monitor the input, output, gain reducti
 **Sticky Peak**: Make the peak indicator stay at its maximum value until the meter is cleared. This mode also includes the sticky clip.
 
 ## Fast Presets
-These three A/B/C buttons provide quick access to pre-saved presets for quick recallability. Each fast preset will store the information on the last state of the compressor on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
+These three A/B/C buttons provide quick access to pre-saved presets for quick recallability.
+
+Each Fast Preset will store the information on the last state of the controls on that preset. The Fast Presets allow for precise parameter recall, ensuring consistency in your productions.
 
 Also, if you do not have any Fast Preset selected, you are actually using a fourth Fast Preset within the Operation Mode and the selected Channel.
 
-So, at any given time you can have 4 active presets for each Operation Mode of each channel, except in stereo mode which logically you cannot choose between one channel's preset and another, so at any given time you have 19 presets ready to be used and copied to each other.
+So, at any given time you can have 4 active presets for each Operation Mode of each channel (None/A/B/C), except in Stereo mode which logically you cannot choose between one channel's preset and another, so at any given time you have 17 presets ready to be used and copied to each other.
 
-These 19 configurations remain in memory even with the equipment turned off and disconnected from the power supply.
+These 17 configurations remain in memory even with the equipment turned off and disconnected from the power supply.
 
 ## Presets Templates (not available in v1)
 In this menu, you can create and manage A/B/C Fast Presets for different modes and save your own User Custom Presets for quick recall ability.
