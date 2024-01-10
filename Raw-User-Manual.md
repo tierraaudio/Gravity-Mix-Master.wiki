@@ -1,4 +1,4 @@
-Thank you for choosing the TIERRA Audio Gravity Mix & Master, a cutting-edge analogue stereo VCA compressor unit designed to meet all your audio production needs. This manual will provide a comprehensive coverage of the controls, five distinct operational modes along with their potential applications, as well as the functionalities of the parameters available in the Gravity Mix & Master. 
+Thank you for choosing the TIERRA Audio Gravity Mix & Master, a cutting-edge analogue VCA compressor unit designed to meet all your audio production needs. This manual will provide a comprehensive coverage of the controls, five distinct operational modes along with their potential applications, as well as the functionalities of the parameters available in the Gravity Mix & Master. 
 
 Additionally, it will also cover the control menus and the connectivity options of this exceptional unit.
 
@@ -12,18 +12,18 @@ Beyond compression, the new Gravity Mix & Master unlocks additional features and
 Providing exceptional sound quality, a user-friendly interface, and a wide range of operation modes to suit your needs, the Gravity Mix & Master will take your mixes and productions to a higher level.
 
 ## Analog Sound Architecture
-Our device boasts a full analogue audio path with premium electronics manufactured in Madrid, guaranteeing exceptional sound quality. The Gravity Mix and Master is a fusion of modern analogue circuitry design and innovative digital technology, delivering a new pinnacle of audio processing excellence. Imparting a distinct character and warmth to audio signals, the two symmetric, independent VCA compressor channels from the Gravity M&M add depth and richness to the sound sought in music production.
+Our device boasts a full analogue audio path with premium electronics manufactured in Madrid, guaranteeing exceptional sound quality. The Gravity Mix & Master is a fusion of modern analogue circuitry design and innovative digital technology, delivering a new pinnacle of audio processing excellence. Imparting a distinct character and warmth to audio signals, the two symmetric, independent VCA compressor channels from the Gravity M&M add depth and richness to the sound sought in music production.
 
-Built to endure the rigours of professional use, the Gravity Mix and Master boasts a robust construction design that stands the test of time in looks and performance. Its ultra-quiet modern power supply, developed by TIERRA Audio, ensures optimal performance in every scenario.
+Built to endure the rigours of professional use, the Gravity Mix & Master boasts a robust construction design that stands the test of time in looks and performance. Its ultra-quiet modern power supply, developed by TIERRA Audio, ensures optimal performance in every scenario.
 
 ## Digital Control and Recall
-Crafted for discerning audio professionals and enthusiasts alike, the Gravity Mix and Master embodies the best of both worlds: the coveted sonic signature of analogue compression and the flexibility and accuracy of digital manipulation. Immerse yourself in a world of unparalleled sonic control and discover the limitless possibilities for refining your sound.
+Crafted for discerning audio professionals and enthusiasts alike, the Gravity Mix & Master embodies the best of both worlds: the coveted sonic signature of analogue compression and the flexibility and accuracy of digital manipulation. Immerse yourself in a world of unparalleled sonic control and discover the limitless possibilities for refining your sound.
 
 Our intuitive digital interface and LCD easily grant you access to many parameters. Fine-tune compression settings, adjust attack and release times, set precise thresholds, and explore advanced features—all at your fingertips.
 
 The digital control system allows for precise parameter recall, ensuring consistency in your productions and enabling you to experiment without limitations.
 
-Connect via USB, Ethernet, WiFi, or Bluetooth for seamless control of the Gravity Mix & Master stereo compressor. Its software uses military-grade encrypted communications for secure operations.
+Connect via USB, Ethernet, WiFi, or Bluetooth for seamless control of the Gravity Mix & Master. Its software uses military-grade encrypted communications for secure operations.
 
 The Gravity M&M also offers DAW control thanks to its free AU, AAX, and VST3 plugins and a free web plugin for mobile for unlimited flexibility.
 
