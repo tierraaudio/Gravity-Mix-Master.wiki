@@ -46,10 +46,11 @@ Moreover, the compressor's capabilities extend beyond compression, doubling as a
 You can switch back and forth between the different operating modes by double clicking on the channel selection buttons.
 
 ## Stereo
-Classic stereo processing for your audio signals. It is the default mode of the Gravity M&M and provides independent and symmetric compression of the stereo signal with a shared parameter setup.
+Classic stereo processing for your audio signals. It is the default mode of the Gravity M&M and provides independent and symmetric compression and expansion of the stereo signal with a shared parameter setup.
+
 In this mode, the external side-chain signal is taken only from the left side-chain input from the back of the unit, and it’s applied on both channels. The right side-chain input is disabled.
 
-This mode ensures that the left and right channels are compressed equally, maintaining the stereo balance. When processing stereo music tracks during mastering, using a stereo compressor helps balance the overall dynamic range of the entire stereo image.
+This mode ensures that the left and right channels are compressed/expanded equally, maintaining the stereo balance. When processing stereo music tracks during mastering, using a stereo compressor/expander helps balance the overall dynamic range of the entire stereo image.
 
 ### In Use
 Applying compression to the stereo bus can help glue together different mix elements, ensuring the overall mix sounds cohesive and controlled without causing an imbalance between the left and right channels.
@@ -59,12 +60,13 @@ Use Gravity M&M on stereo mode on your drum bus to glue it together. Use slow at
 You can also use the stereo mode to apply tape compression on your master bus. Set the ratio to its lower setting (1.5:1), slow attack (position 2 or 3), release in auto (position 1) and bring the threshold below the input signal level so the compressor is always working. This will make the overall mix tighter and rounder, just like tape.
 
 ## Dual Mono
-This mode offers independent processing for the left and right channels. They can be used for processing separate mono-material or stereo-channel material.m
+This mode offers independent processing for the left and right channels. They can be used for processing separate mono-material or stereo-channel material.
+
 While entirely independent, the parameters of both channels can be linked, allowing absolute or relative setting adjustments using only one of the channel controls.
 
 Both side-chains are also independent with their respective external side-chain inputs enabled.
 
-This mode allows using each compressor channel in different mix elements or while tracking two audio sources with completely different settings to control their dynamic independently.
+This mode allows using each compressor/expander channel in different mix elements or while tracking two audio sources with completely different settings to control their dynamic independently.
 
 ### In Use
 You can apply each compressor live when tracking a guitar and a bass. For the guitar’s compressor, try setting the ratio to 4:1, using a medium attack and medium release (position 4 for both), and bringing the threshold down until you get between 3 and 5 dB of gain reduction. Now, bring the blend knob down to 50%, and you will get a fuller natural sound.
@@ -86,9 +88,9 @@ The mid-side mode allows separate processing of the Mid (Mono) and Side (Stereo)
 This mode is interesting during mastering when independent control over the balance of the track needs to be adjusted. Compressing only the mid (centre) channel with a ratio of 4:1, 10 msec attack time (position 3) and auto release (position 1), you can control the dynamics of vocals, bass, and other centrally positioned elements without altering the stereo width making them sound tighter.
 
 ## Serial Mono
-This mode processes audio signals sequentially. The signal is taken from the left Input channel. It is then processed by the left compressor channel first and the right compressor afterwards. Finally, the output of the right compressor is internally routed to the Left Output channel.
+This mode processes audio signals sequentially. The signal is taken from the left Input channel. It is then processed by the first compressor/expander stage (S1) and the second compressor/expander stage (S2) afterwards. Finally, the output of the Right channel is internally routed to the Left Output channel.
 
-The right Input and Output paths are disengaged in this mode, but the External side-chain inputs can still be used for their specific compressors.
+The Right Input and Output paths are disengaged in this mode, but the External side-chain inputs can still be used for their specific compressors/expanders.
 
 ### In Use
 Serial Mono allows a more nuanced approach using different compressors with varied settings in series. This is especially interesting for processing vocals. For instance, the first compressor might handle the initial peaks using a fast attack and fast release with a 4:1 ratio, while the subsequent compressor smooths out the overall dynamic range by bringing the threshold down with a lower ratio, medium attack and auto-release. In this case, you can also experiment by changing the second compressor's knee to medium or soft for smoother operation.
@@ -96,7 +98,7 @@ Serial Mono allows a more nuanced approach using different compressors with vari
 This mode can also be used if more than a single compressor is needed to achieve the desired amount of compression without causing unwanted artefacts or extreme pumping. Using compressors in series can help incrementally control dynamics while distributing the workload across multiple compressors.
 
 ## Parallel Mono
-This mode is designed for simultaneously processing audio signals in parallel paths. The input signal is taken from the Left Input channel and sent to the left compressor unit. Then, the output of the left compressor is sent to both the Left output channel and the right compressor unit for further processing. Finally, the output of the right compressor is sent to the Right Output channel on the back of the unit.
+This mode is designed for simultaneously processing audio signals in parallel paths. The input signal is taken from the Left Input channel and sent to the first stage (S1). Then, the output of the left compressor is sent to both the Left output channel and the right compressor unit for further processing. Finally, the output of the right compressor is sent to the Right Output channel on the back of the unit.
 
 ### In Use
 This setup allows complete signal processing control and flexibility for multiple applications like vocal compression or NewYork-type compression.
