@@ -64,14 +64,15 @@ _GMM --> Plugin_
       "device_name": "Gravity Mix & Master"
     },
     "state": {
-      "mode": 0,
-      "link_type": 0,
-      "channel": 0,
+      "mode": 0, // 0 = stereo | 1 = dual | 2 = ms | 3 = serial | 4 = parallel
+      "link_type": 0, // 0 = absolute | 1 = relative | 2 = elastic
+      "channel": 0, // 0 = left/mid/s1 | 1 = right/side/s2
       "channels": [
         {
           "id": 0,
           "role": "Left",
           "name": "Channel 1",
+          "color": "FF0000",
           "fast_preset": 0,
           "threshold": 100,
           "makeup": 0,
