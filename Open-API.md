@@ -28,6 +28,7 @@ _Plugin --> GMM_
 
 Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
 
+**Petición**
 ```json
 {
     "command": "init",
@@ -38,13 +39,25 @@ Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
-### Comando 'state'
+**Respuesta**
+```json
+{
+    "result": "init",
+    "data": {
+        "procotol": 1,
+        "device": "gmm",
+        "sn": "11:22:33:44:55:66"
+    }
+}
+```
+
+### Comando 'set-state'
 
 _GMM --> Plugin_
 
 ```json
 {
-  "command": "current-state",
+  "command": "set-state",
   "data": {
     "config": {
       "protocol": 1,
