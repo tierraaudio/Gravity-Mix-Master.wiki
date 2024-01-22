@@ -63,7 +63,8 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
         "code": 1,
         "message": "Bad PIN number."
     }
-}```
+}
+```
 
 ### Comando 'set-state'
 
