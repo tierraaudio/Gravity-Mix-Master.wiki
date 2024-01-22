@@ -1,6 +1,6 @@
 Gravity Mix & Master ofrece una Open API (Open Application Programming Interface) para que cualquiera pueda conectarse remotamente al dispositivo y controlarlo como si estuviese físicamente frente a él.
 
-Esta Open API está basada en el intercambio de mensajes en formato JSON que pueden ser transportados a través de redes cableadas (Ethernet y USB) e inalámbricas (WiFi y Bluetooth).
+Esta Open API está basada en el intercambio de mensajes en formato JSON a través de un WebSocket HTTPS.
 
 Al dispositivo software o hardware que se conecta remotamente a un GMM a través de la Open API lo llamamos 'Plugin'.
 
