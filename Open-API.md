@@ -26,13 +26,13 @@ _Plugin --> GMM_
 
 Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
 
-`{`
-    `command: "init",`
-    `data: {`
-        `procotol: 1,`
-        `device_type: "plugin-vst"`
-    `}`
-`}`
+```json {
+    command: "init",
+    data: {
+        procotol: 1,
+        device_type: "plugin-vst"
+    }
+}```
 
 _GMM --> Plugin_
 
