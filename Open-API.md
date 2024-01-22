@@ -91,35 +91,13 @@ _GMM --> Plugin_
           "notch_f": 127,
           "notch_g": 255,
           "notch_q": 60,
-          "vu": 0,
           "bypass": false,
           "mute": true
+          "vu_mapping": 2,
+          "vu_mode": 0,
+          "vu_seconds": 2,
+          "vu_value": 0,
         }
-      ],
-      "vu_mapping": 2,
-      "vu_mode": 0,
-      "vu_seconds": 2,
-      "vu_state": [
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ]
       ]
     }
   }
