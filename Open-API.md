@@ -24,11 +24,12 @@ Hay un tipo especial de resultado llamado 'error'.
 
 ### Comando 'init'
 
-_Plugin --> GMM_
-
-Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
+Inicia una nueva conexión desde un plugin hacia el GMM.
 
 **Petición**
+
+_Plugin --> GMM_
+
 ```json
 {
     "command": "init",
@@ -40,6 +41,9 @@ Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
 ```
 
 **Respuesta**
+
+_GMM --> Plugin_
+
 ```json
 {
     "result": "init",
