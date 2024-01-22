@@ -2,9 +2,11 @@ Gravity Mix & Master ofrece una Open API (Open Application Programming Interface
 
 Esta Open API está basada en el intercambio de mensajes en formato JSON que pueden ser transportados a través de redes cableadas (Ethernet y USB) e inalámbricas (WiFi y Bluetooh).
 
+Al dispositivo software o hardware que se conecta remotamente a un GMM a través de la Open API lo llamamos 'Plugin'.
+
 ## Formato de los mensajes
 
-Los mensajes representan comandos (peticiones) y resultados (las respuestas a dichas peticiones).
+Los mensajes representan comandos (peticiones) y resultados (las respuestas a dichas peticiones) que intercambia GMM con uno o varios Plugins a la vez.
 
 Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado 'command' o 'result', en función de si es una petición (un comando), o una respuesta (el resultado de haber llamado a un comando).
 
