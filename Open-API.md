@@ -38,9 +38,9 @@ Sirve para iniciar una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
-_GMM --> Plugin_
-
 ### Comando 'state'
+
+_GMM --> Plugin_
 
 ```json
 {
