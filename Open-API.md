@@ -33,7 +33,8 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
     "command": "init",
     "data": {
         "procotol": 1,
-        "device_type": "plugin-vst"
+        "device_type": "plugin-vst",
+        "pin": 678934
     }
 }
 ```
@@ -42,14 +43,25 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ```json
 {
-    "result": "init",
+    "result": "init-success",
     "data": {
         "procotol": 1,
-        "device": "gmm",
-        "sn": "11:22:33:44:55:66"
+        "device_type": "tierra-audio-gmm",
+        "sn": "1",
+        "mac": "11:22:33:44:55:66",
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
 }
 ```
+
+```json
+{
+    "result": "init-error",
+    "data": {
+        "code": 1,
+        "message": "Bad PIN number."
+    }
+}
 
 ### Comando 'set-state'
 
@@ -58,6 +70,7 @@ _GMM --> Plugin_
 ```json
 {
   "command": "set-state",
+  "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "data": {
     "config": {
       "protocol": 1,
