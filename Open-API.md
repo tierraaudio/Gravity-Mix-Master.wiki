@@ -39,7 +39,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
-**Respuesta** (_GMM --> Plugin_)
+**Respuesta Éxito** (_GMM --> Plugin_)
 
 ```json
 {
@@ -54,6 +54,8 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
+**Respuesta Fallida** (_GMM --> Plugin_)
+
 ```json
 {
     "result": "init-error",
@@ -61,7 +63,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
         "code": 1,
         "message": "Bad PIN number."
     }
-}
+}```
 
 ### Comando 'set-state'
 
