@@ -48,8 +48,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
         "procotol": 1,
         "device_type": "tierra-audio-gmm",
         "sn": "1",
-        "mac": "11:22:33:44:55:66",
-        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "mac": "11:22:33:44:55:66"
     }
 }
 ```
