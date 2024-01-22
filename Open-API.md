@@ -18,7 +18,7 @@ Este campo tiene un formato totalmente abierto, pues su contenido y estructura d
 
 Hay un tipo especial de resultado llamado 'error'.
 
-##Comandos disponibles
+## Comandos disponibles
 
 ### Comando 'init'
 
