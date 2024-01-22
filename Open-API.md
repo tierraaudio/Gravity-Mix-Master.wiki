@@ -26,9 +26,7 @@ Hay un tipo especial de resultado llamado 'error'.
 
 Inicia una nueva conexión desde un plugin hacia el GMM.
 
-**Petición**
-
-_Plugin --> GMM_
+**Petición** (_Plugin --> GMM_)
 
 ```json
 {
@@ -40,9 +38,7 @@ _Plugin --> GMM_
 }
 ```
 
-**Respuesta**
-
-_GMM --> Plugin_
+**Respuesta** (_GMM --> Plugin_)
 
 ```json
 {
