@@ -159,24 +159,17 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
             "mode": 0,
             "link_type": 0,
             "active_channel": 0,
-            "bypass": [
-                false,
-                false
-            ],
-            "mute": [
-                false,
-                false
-            ],
-            "fast_preset": [
-                0,
-                1
-            ],
             "channels": [
                 {
                     "id": 0,
                     "role": "Left",
                     "name": "Channel 1",
-                    "color": "FF0000",
+                    "color": {
+                        "r": 255,
+                        "g": 0,
+                        "b": 0,
+                    },
+                    "fast_preset": 0,
                     "threshold": 100,
                     "threshold_bypass": false,
                     "makeup": 0,
@@ -191,17 +184,28 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                     "knee": 2,
                     "filters_bypass": false,
                     "sc_ext": false,
-                    "lpf": true,
+                    "hpf": true,
+                    "hpf_f": 10,
+                    "lpf": false,
                     "lpf_f": 125,
                     "notch": false,
                     "notch_f": 127,
                     "notch_g": 255,
                     "notch_q": 60,
+                    "bypass": false,
+                    "mute": false,
                     "vu_mapping": 2,
                     "vu_mode": 0,
                     "vu_seconds": 2,
-                    "vu_value": 0
+                    "auto_gr": false
                 }
+            ],
+            "vu": [
+                100,
+                50,
+                35,
+                12,
+                0
             ]
         }
     }
@@ -247,6 +251,13 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
             "mute": [
                  false,
                  false
+            ],
+            "fast_presets": [
+                 0,
+                 1,
+                 3,
+                 0,
+                 2
             ],
             "channels": [
                 [
