@@ -159,13 +159,24 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
       "mode": 0,
       "link_type": 0,
       "active_channel": 0,
+      "bypass": [
+          false,
+          false
+      ],
+      "mute": [
+          false,
+          false
+      ],
+      "fast_preset": [
+          0,
+          1
+      ],
       "channels": [
         {
           "id": 0,
           "role": "Left",
           "name": "Channel 1",
           "color": "FF0000",
-          "fast_preset": 0,
           "threshold": 100,
           "threshold_bypass": false,
           "makeup": 0,
@@ -186,8 +197,6 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
           "notch_f": 127,
           "notch_g": 255,
           "notch_q": 60,
-          "bypass": false,
-          "mute": true
           "vu_mapping": 2,
           "vu_mode": 0,
           "vu_seconds": 2,
@@ -231,6 +240,14 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
             "mode": 0,
             "link_type": 0,
             "active_channel": 0,
+            "bypass": [
+                 false,
+                 false
+            ],
+            "mute": [
+                 false,
+                 false
+            ],
             "channels": [
                 [
                     [
