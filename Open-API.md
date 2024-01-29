@@ -129,23 +129,26 @@ Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados
 }
 ```
 
-
 ### Comando 'get-state'
 
-Solicita al GGM o al Plugin que le envíe un comando 'set-state'.
+Solicita al GMM o al Plugin que le devuelva un comando 'set-state'.
 
 ```json
 {
     "command": "get-state",
     "data": {
-        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": 0
     }
 }
 ```
 
+**Valores opcionales**
+* mode: devuelve solo el status del modo indicado. Si no se indica este parámetro, devuelve el modo seleccionado.
+
 ### Comando 'set-state'
 
-Envía al GGM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
+Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
 
 ```json
 {
@@ -200,3 +203,57 @@ Envía al GGM o al Plugin el estado actual del dispositivo a nivel de parámetro
 * mode: 0 = stereo | 1 = dual | 2 = ms | 3 = serial | 4 = parallel
 * link_type: 0 = absolute | 1 = relative | 2 = elastic
 * active_channel: 0 = left/mid/s1 | 1 = right/side/s2
+
+
+### Comando 'get-fullstate'
+
+Solicita al GMM o al Plugin que le devuelva un comando 'set-fullstate'.
+
+```json
+{
+    "command": "get-fullstate",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+}
+```
+
+### Comando 'set-fullstate'
+
+Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel de parámetros de audio. No envía datos del dispositivo (get-device) ni de su configuración (get-config).
+
+```json
+{
+    "command": "set-fullstate",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "state":
+            "mode": 0,
+            "link_type": 0,
+            "active_channel": 0,
+            "channels": [
+                [
+                    [
+                        [
+                            {None},
+                            {A},
+                            {B},
+                            {C}
+                        ],
+                        [
+                            {None},
+                            {A},
+                            {B},
+                            {C}
+                        ]
+                    ]
+                ], 
+                [dual],
+                [ms],
+                [serial],
+                [parallel]
+            ]
+        }
+    }
+}
+```
