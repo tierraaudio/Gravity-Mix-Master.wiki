@@ -8,11 +8,11 @@ En adelante, al dispositivo software o hardware que se conecte remotamente a un 
 
 Los mensajes representan comandos (peticiones) y resultados (las respuestas a dichas peticiones) que intercambia GMM con uno o varios Plugins a la vez.
 
-Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado _'command'_ o _'result'_, en función de si es una petición (un comando), o una respuesta (el resultado de haber llamado a un comando).
+Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado _'command'_, independientemente de que sea una solicitud o una respuesta.
 
 ## Parámetros de los mensajes
 
-Todos los mensajes, tanto _'command'_ como _'result'_, pueden incluir parámetros que deben ir estructurados dentro del objeto _'data'_.
+Todos los mensajes pueden incluir parámetros que deben ir estructurados dentro del objeto _'data'_.
 
 Este campo _'data'_ tiene un formato abierto, es decir, que su contenido y estructura dependerán del tipo de petición o de respuesta que se realice en cada momento.
 
@@ -57,7 +57,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ```json
 {
-    "result": "init-success",
+    "command": "init-success",
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "device": {
@@ -81,7 +81,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ```json
 {
-    "result": "error",
+    "command": "error",
     "data": {
         "code": 5,
         "message": "Auth error. Bad PIN number.",
@@ -92,8 +92,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ### Comando 'ping'
 
-_GMM --> Plugin_
-_Plugin --> GMM_
+_GMM_ --> _Plugin_ --> _GMM_
 
 Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_inerval' dentro de la respuesta 'init-success'.
 
@@ -109,7 +108,7 @@ Este comando sirve para mantener abierto el canal de comunicación. Los Plugins 
 **Respuesta exitosa**
 ```json
 {
-    "result": "pong",
+    "command": "pong",
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
@@ -122,7 +121,7 @@ Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados
 
 ```json
 {
-    "result": "error",
+    "command": "error",
     "data": {
         "code": 1,
         "message": "Not auth",
@@ -134,8 +133,10 @@ Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados
 
 ### Comando 'get-state'
 
-_GMM --> Plugin_
-_Plugin --> GMM_
+_GMM_ --> _Plugin_
+_Plugin_ --> _GMM_
+
+Solicita al GGM o al Plugin que le envíe un comando 'set-state'.
 
 ```json
 {
@@ -148,8 +149,10 @@ _Plugin --> GMM_
 
 ### Comando 'set-state'
 
-_GMM --> Plugin_
-_Plugin --> GMM_
+_GMM_ --> _Plugin_
+_Plugin_ --> _GMM_
+
+Envía al GGM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
 
 ```json
 {
