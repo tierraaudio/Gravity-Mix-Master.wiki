@@ -162,7 +162,7 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "state": {
-            "mode": 0,
+            "operation_mode": 0,
             "link_type": 0,
             "active_channel": 0,
             "channels": [
@@ -170,11 +170,7 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                     "id": 0,
                     "role": "Left",
                     "name": "Channel 1",
-                    "color": {
-                        "r": 255,
-                        "g": 0,
-                        "b": 0,
-                    },
+                    "color": 0xFF0000,
                     "fast_preset": 0,
                     "threshold": 100,
                     "threshold_bypass": false,
