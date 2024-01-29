@@ -43,7 +43,8 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
     "command": "init",
     "data": {
         "procotol": 1,
-        "device_type": "plugin-vst",
+        "type": "plugin-vst-win",
+        "version": 1,
         "pin": 678934
     }
 }
@@ -55,10 +56,18 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 {
     "result": "init-success",
     "data": {
-        "procotol": 1,
-        "device_type": "tierra-audio-gmm",
-        "sn": "1",
-        "mac": "11:22:33:44:55:66"
+        "device": {
+            "model": "TA-DEV-009-001"
+            "name": "Gravity Mix & Master"
+            "firmware": 5,
+            "sn": "XXXX-XXXX-XXXX-XXXX-XXXX",
+            "protocol": 1,
+            "mac_address": {
+                "eth": "11:22:33:44:55:66",
+                "wifi": "11:22:33:44:55:66",
+                "bt": "11:22:33:44:55:66"
+            }
+        }
     }
 }
 ```
@@ -71,8 +80,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
     "data": {
         "code": 5,
         "message": "Auth error. Bad PIN number.",
-        "extra": {
-        }
+        "extra": {}
     }
 }
 ```
@@ -80,20 +88,17 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 ### Comando 'set-state'
 
 _GMM --> Plugin_
+_Plugin --> GMM_
 
 ```json
 {
   "command": "set-state",
   "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "data": {
-    "config": {
-      "protocol": 1,
-      "device_name": "Gravity Mix & Master"
-    },
     "state": {
       "mode": 0,
       "link_type": 0,
-      "channel": 0,
+      "active_channel": 0,
       "channels": [
         {
           "id": 0,
@@ -137,4 +142,4 @@ _GMM --> Plugin_
 **Valores posibles**
 * mode: 0 = stereo | 1 = dual | 2 = ms | 3 = serial | 4 = parallel
 * link_type: 0 = absolute | 1 = relative | 2 = elastic
-* channel: 0 = left/mid/s1 | 1 = right/side/s2
+* active_channel: 0 = left/mid/s1 | 1 = right/side/s2
