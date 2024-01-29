@@ -2,7 +2,7 @@ Gravity Mix & Master ofrece una Open API (Open Application Programming Interface
 
 Esta Open API está basada en el intercambio de mensajes en formato JSON a través de un WebSocket HTTPS.
 
-Al dispositivo software o hardware que se conecta remotamente a un GMM a través de la Open API lo llamamos 'Plugin'.
+En adelante, al dispositivo software o hardware que se conecte remotamente a un GMM a través de la Open API lo llamaremos 'Plugin'.
 
 ## Formato de los mensajes
 
@@ -12,13 +12,23 @@ Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres
 
 ## Parámetros de los mensajes
 
-Todos los mensajes, tanto _'command'_ como _'result'_, pueden incluir parámetros o contenido que debe ir estructurado dentro del objeto _'data'_.
+Todos los mensajes, tanto _'command'_ como _'result'_, pueden incluir parámetros que deben ir estructurados dentro del objeto _'data'_.
 
-Este campo tiene un formato totalmente abierto, pues su contenido y estructura dependerán del tipo de petición o de respuesta que se realice en cada momento.
+Este campo _'data'_ tiene un formato abierto, es decir, que su contenido y estructura dependerán del tipo de petición o de respuesta que se realice en cada momento.
 
 ## Gestión de errores
 
 Hay un tipo especial de resultado llamado 'error'.
+
+Los resultados de tipo 'error' contendrán siempre un campo 'code' y un campo 'message' en el cuerpo.
+
+Estos son los posibles códigos de error:
+
+|  code  | message
+|:-------:------------------
+| 1      | Connection error
+|--------|------------------
+|
 
 ## Comandos disponibles
 
@@ -57,7 +67,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ```json
 {
-    "result": "init-error",
+    "result": "error",
     "data": {
         "code": 1,
         "message": "Bad PIN number."
