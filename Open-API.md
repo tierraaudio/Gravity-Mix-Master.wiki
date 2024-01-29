@@ -170,7 +170,7 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                     "id": 0,
                     "role": "Left",
                     "name": "Channel 1",
-                    "color": 0xFF0000,
+                    "color": 16711680,
                     "fast_preset": 0,
                     "threshold": 100,
                     "threshold_bypass": false,
