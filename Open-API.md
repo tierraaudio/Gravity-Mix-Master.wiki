@@ -274,23 +274,28 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
                  2
             ],
             "channels": [
-                [
+                [ // Stereo
                     [
-                        [
-                            {None},
-                            {A},
-                            {B},
-                            {C}
-                        ],
-                        [
-                            {None},
-                            {A},
-                            {B},
-                            {C}
-                        ]
+                        {None State},
+                        {A State},
+                        {B State},
+                        {C State}
                     ]
                 ], 
-                [dual],
+                [ // Dual
+                    [
+                        {None State},
+                        {A State},
+                        {B State},
+                        {C State}
+                    ],
+                    [
+                        {None State},
+                        {A State},
+                        {B State},
+                        {C State}
+                    ]
+                ],
                 [ms],
                 [serial],
                 [parallel]
