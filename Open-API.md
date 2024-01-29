@@ -73,7 +73,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
                 "eth": "11:22:33:44:55:66",
                 "wifi": "11:22:33:44:55:66",
                 "bt": "11:22:33:44:55:66"
-            },
+            }
         },
         "config": {
             "ping_interval": 30
