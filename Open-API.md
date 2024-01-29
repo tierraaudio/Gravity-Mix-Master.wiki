@@ -47,9 +47,11 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
     "command": "init",
     "data": {
         "procotol": 1,
-        "type": "plugin-vst-win",
+        "type": "plugin-vst",
+        "os": "windows"
         "version": 1,
-        "pin": 678934
+        "pin": 678934,
+        "sync_mode": 0
     }
 }
 ```
@@ -62,6 +64,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "device": {
+            "protocol": 1,
             "model": "TA-DEV-009-001"
             "name": "Gravity Mix & Master"
             "firmware": 5,
@@ -71,9 +74,12 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
                 "wifi": "11:22:33:44:55:66",
                 "bt": "11:22:33:44:55:66"
             },
-            "protocol": 1,
-            "ping_timeout": 30
-        }
+        },
+        "config": {
+            "ping_interval": 30
+        },
+        "status": {},
+        "pulse": {}
     }
 }
 ```
@@ -93,7 +99,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 
 ### 'ping'
 
-Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_inerval' dentro de la respuesta 'init-success'.
+Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_interval' dentro del objeto 'config' de la respuesta 'init-success'.
 
 ```json
 {
