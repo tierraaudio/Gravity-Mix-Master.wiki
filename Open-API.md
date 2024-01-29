@@ -8,7 +8,7 @@ En adelante, al dispositivo software o hardware que se conecte remotamente a un 
 
 Los mensajes representan comandos (peticiones) y resultados (las respuestas a dichas peticiones) que intercambia GMM con uno o varios Plugins a la vez.
 
-Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado 'command' o 'result', en función de si es una petición (un comando), o una respuesta (el resultado de haber llamado a un comando).
+Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado _'command'_ o _'result'_, en función de si es una petición (un comando), o una respuesta (el resultado de haber llamado a un comando).
 
 ## Parámetros de los mensajes
 
@@ -18,17 +18,17 @@ Este campo _'data'_ tiene un formato abierto, es decir, que su contenido y estru
 
 ## Gestión de errores
 
-Hay un tipo especial de resultado llamado 'error'.
+Hay un tipo especial de resultado llamado _'error'_.
 
-Los resultados de tipo 'error' contendrán siempre un campo 'code' y un campo 'message' en el cuerpo.
+Los resultados de tipo _'error'_ contendrán siempre un campo _'code'_ y un campo _'message'_ en el objeto _'data'_.
 
 Estos son los posibles códigos de error:
 
-|  code  | message
-|:-------:------------------
-| 1      | Connection error
-|--------|------------------
-|
+* **1**: Connection error.
+* **2**: Memory error.
+* **3**: Bad parameter.
+* **4**: Bad protocol.
+* **5**: Bad PIN number.
 
 ## Comandos disponibles
 
@@ -69,8 +69,10 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 {
     "result": "error",
     "data": {
-        "code": 1,
-        "message": "Bad PIN number."
+        "code": 5,
+        "message": "Auth error. Bad PIN number.",
+        "extra": {
+        }
     }
 }
 ```
