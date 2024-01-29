@@ -36,7 +36,7 @@ Estos son los posibles códigos de error:
 
 ## Comandos disponibles
 
-### Comando 'init'
+### 'init'
 
 Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 
@@ -91,7 +91,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 }
 ```
 
-### Comando 'ping'
+### 'ping'
 
 Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_inerval' dentro de la respuesta 'init-success'.
 
@@ -129,7 +129,7 @@ Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados
 }
 ```
 
-### Comando 'get-state'
+### 'get-state'
 
 Solicita al GMM o al Plugin que le devuelva un comando 'set-state'.
 
@@ -146,7 +146,7 @@ Solicita al GMM o al Plugin que le devuelva un comando 'set-state'.
 **Valores opcionales**
 * mode: devuelve solo el status del modo indicado. Si no se indica este parámetro, devuelve el modo seleccionado.
 
-### Comando 'set-state'
+### 'set-state'
 
 Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
 
@@ -205,7 +205,7 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
 * active_channel: 0 = left/mid/s1 | 1 = right/side/s2
 
 
-### Comando 'get-fullstate'
+### 'get-fullstate'
 
 Solicita al GMM o al Plugin que le devuelva un comando 'set-fullstate'.
 
@@ -218,7 +218,7 @@ Solicita al GMM o al Plugin que le devuelva un comando 'set-fullstate'.
 }
 ```
 
-### Comando 'set-fullstate'
+### 'set-fullstate'
 
 Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel de parámetros de audio. No envía datos del dispositivo (get-device) ni de su configuración (get-config).
 
