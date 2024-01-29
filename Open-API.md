@@ -95,6 +95,8 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 _GMM --> Plugin_
 _Plugin --> GMM_
 
+Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_inerval' dentro de la respuesta 'init-success'.
+
 ```json
 {
     "command": "ping",
@@ -107,7 +109,7 @@ _Plugin --> GMM_
 **Respuesta exitosa**
 ```json
 {
-    "command": "pong",
+    "result": "pong",
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
