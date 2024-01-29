@@ -24,13 +24,14 @@ Los resultados de tipo _'error'_ contendrán siempre un campo _'code'_ y un camp
 
 Estos son los posibles códigos de error:
 
-* **1**: Connection error.
+* **1**: Not auth.
 * **2**: Memory error.
 * **3**: Bad parameter.
 * **4**: Bad protocol.
 * **5**: Bad PIN number.
 * **6**: Bad security token.
 * **7**: Bad message format.
+* **8**: Unknown connection error.
 
 ## Comandos disponibles
 
@@ -52,7 +53,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
-**Respuesta Éxito** (_GMM --> Plugin_)
+**Respuesta exitosa** (_GMM --> Plugin_)
 
 ```json
 {
@@ -64,18 +65,19 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
             "name": "Gravity Mix & Master"
             "firmware": 5,
             "sn": "XXXX-XXXX-XXXX-XXXX-XXXX",
-            "protocol": 1,
             "mac_address": {
                 "eth": "11:22:33:44:55:66",
                 "wifi": "11:22:33:44:55:66",
                 "bt": "11:22:33:44:55:66"
-            }
+            },
+            "protocol": 1,
+            "ping_timeout": 30
         }
     }
 }
 ```
 
-**Respuesta Fallida** (_GMM --> Plugin_)
+**Respuesta fallida** (_GMM --> Plugin_)
 
 ```json
 {
@@ -87,6 +89,46 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
     }
 }
 ```
+
+### Comando 'ping'
+
+_GMM --> Plugin_
+_Plugin --> GMM_
+
+```json
+{
+    "command": "ping",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+}
+```
+
+**Respuesta exitosa**
+```json
+{
+    "command": "pong",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+}
+```
+
+**Respuesta fallida**
+
+Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados.
+
+```json
+{
+    "result": "error",
+    "data": {
+        "code": 1,
+        "message": "Not auth",
+        "extra": {}
+    }
+}
+```
+
 
 ### Comando 'get-state'
 
@@ -100,6 +142,7 @@ _Plugin --> GMM_
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
 }
+```
 
 ### Comando 'set-state'
 
