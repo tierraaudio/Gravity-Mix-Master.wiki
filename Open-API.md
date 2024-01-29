@@ -29,6 +29,8 @@ Estos son los posibles códigos de error:
 * **3**: Bad parameter.
 * **4**: Bad protocol.
 * **5**: Bad PIN number.
+* **6**: Bad security token.
+* **7**: Bad message format.
 
 ## Comandos disponibles
 
@@ -56,6 +58,7 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 {
     "result": "init-success",
     "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "device": {
             "model": "TA-DEV-009-001"
             "name": "Gravity Mix & Master"
@@ -85,6 +88,19 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 }
 ```
 
+### Comando 'get-state'
+
+_GMM --> Plugin_
+_Plugin --> GMM_
+
+```json
+{
+    "command": "get-state",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+}
+
 ### Comando 'set-state'
 
 _GMM --> Plugin_
@@ -93,8 +109,8 @@ _Plugin --> GMM_
 ```json
 {
   "command": "set-state",
-  "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "data": {
+    "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "state": {
       "mode": 0,
       "link_type": 0,
