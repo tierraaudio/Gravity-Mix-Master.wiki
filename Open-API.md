@@ -152,59 +152,59 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
 
 ```json
 {
-  "command": "set-state",
-  "data": {
-    "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "state": {
-      "mode": 0,
-      "link_type": 0,
-      "active_channel": 0,
-      "bypass": [
-          false,
-          false
-      ],
-      "mute": [
-          false,
-          false
-      ],
-      "fast_preset": [
-          0,
-          1
-      ],
-      "channels": [
-        {
-          "id": 0,
-          "role": "Left",
-          "name": "Channel 1",
-          "color": "FF0000",
-          "threshold": 100,
-          "threshold_bypass": false,
-          "makeup": 0,
-          "makeup_bypass": false,
-          "blend": 100,
-          "blend_bypass": false,
-          "attack": 0,
-          "release": 5,
-          "ratio": 3,
-          "expander": false,
-          "expander_ratio": 0,
-          "knee": 2,
-          "filters_bypass": false,
-          "sc_ext": false,
-          "lpf": true,
-          "lpf_f": 125,
-          "notch": false,
-          "notch_f": 127,
-          "notch_g": 255,
-          "notch_q": 60,
-          "vu_mapping": 2,
-          "vu_mode": 0,
-          "vu_seconds": 2,
-          "vu_value": 0,
+    "command": "set-state",
+    "data": {
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "state": {
+            "mode": 0,
+            "link_type": 0,
+            "active_channel": 0,
+            "bypass": [
+                false,
+                false
+            ],
+            "mute": [
+                false,
+                false
+            ],
+            "fast_preset": [
+                0,
+                1
+            ],
+            "channels": [
+                {
+                    "id": 0,
+                    "role": "Left",
+                    "name": "Channel 1",
+                    "color": "FF0000",
+                    "threshold": 100,
+                    "threshold_bypass": false,
+                    "makeup": 0,
+                    "makeup_bypass": false,
+                    "blend": 100,
+                    "blend_bypass": false,
+                    "attack": 0,
+                    "release": 5,
+                    "ratio": 3,
+                    "expander": false,
+                    "expander_ratio": 0,
+                    "knee": 2,
+                    "filters_bypass": false,
+                    "sc_ext": false,
+                    "lpf": true,
+                    "lpf_f": 125,
+                    "notch": false,
+                    "notch_f": 127,
+                    "notch_g": 255,
+                    "notch_q": 60,
+                    "vu_mapping": 2,
+                    "vu_mode": 0,
+                    "vu_seconds": 2,
+                    "vu_value": 0
+                }
+            ]
         }
-      ]
     }
-  }
 }
 ```
 
