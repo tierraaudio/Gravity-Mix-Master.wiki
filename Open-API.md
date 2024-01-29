@@ -48,8 +48,8 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
     "data": {
         "procotol": 1,
         "type": "plugin-vst",
-        "os": "windows"
         "version": 1,
+        "os": "windows"
         "pin": 678934,
         "sync_mode": 0
     }
@@ -71,7 +71,8 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
             "sn": "XXXX-XXXX-XXXX-XXXX-XXXX",
             "mac_address": {
                 "eth": "11:22:33:44:55:66",
-                "wifi": "11:22:33:44:55:66",
+                "wifi_sta": "11:22:33:44:55:66",
+                "wifi_ap": "11:22:33:44:55:66",
                 "bt": "11:22:33:44:55:66"
             }
         },
@@ -143,8 +144,7 @@ Solicita al GMM o al Plugin que le devuelva un comando 'set-state'.
 {
     "command": "get-state",
     "data": {
-        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "mode": 0
+        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
 }
 ```
