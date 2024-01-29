@@ -8,36 +8,37 @@ En adelante, al dispositivo software o hardware que se conecte remotamente a un 
 
 Los mensajes representan comandos (peticiones) y resultados (las respuestas a dichas peticiones) que intercambia GMM con uno o varios Plugins a la vez.
 
-Todo mensaje debe incluir, al menos, un campo de tipo texto (hasta 32 caracteres) llamado _'command'_, independientemente de que sea una solicitud o una respuesta.
+Todo mensaje debe incluir, al menos, un campo de tipo texto (de hasta 32 caracteres) llamado _'command'_, independientemente de que la petición enviada sea una solicitud o una respuesta a una solicitud.
 
 ## Parámetros de los mensajes
 
 Todos los mensajes pueden incluir parámetros que deben ir estructurados dentro del objeto _'data'_.
 
-Este campo _'data'_ tiene un formato abierto, es decir, que su contenido y estructura dependerán del tipo de petición o de respuesta que se realice en cada momento.
+Este campo _'data'_ tiene un formato variable, puesto que su contenido y estructura dependerán del tipo de petición o de respuesta que se realice en cada momento.
 
 ## Gestión de errores
 
-Hay un tipo especial de resultado llamado _'error'_.
+Hay un tipo especial de comando llamado _'error'_.
 
-Los resultados de tipo _'error'_ contendrán siempre un campo _'code'_ y un campo _'message'_ en el objeto _'data'_.
+Los commandos de tipo _'error'_ contendrán siempre un campo _'code'_ y un campo _'message'_ en el objeto _'data'_.
 
 Estos son los posibles códigos de error:
 
 * **1**: Not auth.
 * **2**: Memory error.
-* **3**: Bad parameter.
+* **3**: Bad data parameter.
 * **4**: Bad protocol.
 * **5**: Bad PIN number.
 * **6**: Bad security token.
 * **7**: Bad message format.
-* **8**: Unknown connection error.
+* **8**: Bad command.
+* **9**: Unknown connection error.
 
 ## Comandos disponibles
 
 ### Comando 'init'
 
-Inicia una nueva conexión desde un plugin hacia el GMM.
+Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 
 **Petición** (_Plugin --> GMM_)
 
@@ -92,8 +93,6 @@ Inicia una nueva conexión desde un plugin hacia el GMM.
 
 ### Comando 'ping'
 
-_GMM_ --> _Plugin_ --> _GMM_
-
 Este comando sirve para mantener abierto el canal de comunicación. Los Plugins deben enviar comandos de tipo 'Ping' en un intervalo máximo que el GMM indicará como parámetro 'ping_inerval' dentro de la respuesta 'init-success'.
 
 ```json
@@ -133,9 +132,6 @@ Si hemos excedido el tiempo del ping, nos devolverá que no estamos autenticados
 
 ### Comando 'get-state'
 
-_GMM_ --> _Plugin_
-_Plugin_ --> _GMM_
-
 Solicita al GGM o al Plugin que le envíe un comando 'set-state'.
 
 ```json
@@ -148,9 +144,6 @@ Solicita al GGM o al Plugin que le envíe un comando 'set-state'.
 ```
 
 ### Comando 'set-state'
-
-_GMM_ --> _Plugin_
-_Plugin_ --> _GMM_
 
 Envía al GGM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
 
