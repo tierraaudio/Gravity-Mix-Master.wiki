@@ -241,7 +241,7 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
     "command": "set-fullstate",
     "data": {
         "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "state":
+        "state": {
             "mode": 0,
             "link_type": 0,
             "active_channel": 0,
