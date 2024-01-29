@@ -174,6 +174,7 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                     "threshold_bypass": false,
                     "makeup": 0,
                     "makeup_bypass": false,
+                    "makeup_auto_gr": false
                     "blend": 100,
                     "blend_bypass": false,
                     "attack": 0,
@@ -197,15 +198,9 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                     "vu_mapping": 2,
                     "vu_mode": 0,
                     "vu_seconds": 2,
-                    "auto_gr": false
+                    "vu_value": 100,
+                    "vu_peak": true
                 }
-            ],
-            "vu": [
-                100,
-                50,
-                35,
-                12,
-                0
             ]
         }
     }
@@ -280,6 +275,13 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
                 [ms],
                 [serial],
                 [parallel]
+            ],
+            "vu": [
+                {"value": 100, "peak": false },
+                {"value": 0, "peak": false },
+                {"value": 0, "peak": false },
+                {"value": 0, "peak": false },
+                {"value": 0, "peak": false }
             ]
         }
     }
