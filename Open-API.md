@@ -47,7 +47,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
     "command": "init",
     "data": {
         "api_version": 1,
-        "type": "plugin-vst",
+        "plugin_type": "plugin-vst",
         "plugin_version": 1,
         "system": "windows"
         "pin": 678934,
