@@ -27,7 +27,7 @@ Estos son los posibles códigos de error:
 * **1**: Not auth.
 * **2**: Memory error.
 * **3**: Bad data parameter.
-* **4**: Bad protocol.
+* **4**: Bad API version.
 * **5**: Bad PIN number.
 * **6**: Bad security token.
 * **7**: Bad message format.
