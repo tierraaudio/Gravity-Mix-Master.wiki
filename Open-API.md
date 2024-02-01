@@ -220,14 +220,30 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                 "notch_q_value": 0.22,
                 "vu_mapping": 2,
                 "vu_mode": 0,
-                "vu_seconds": 2,
-                "vu_value": 100,
-                "vu_peak": true
+                "vu_seconds": 2
             }
         ],
         "vu": [
-            {"value": 100, "peak": true },
-            {"value": 90, "peak": false }
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ]           
         ]
     }
 }
