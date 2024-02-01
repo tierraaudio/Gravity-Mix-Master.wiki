@@ -259,6 +259,13 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
         "operation_mode": 0,
         "link_type": 0,
         "active_channel": 0,
+        "fast_presets": [
+            [0, 0],
+            [0, 0],
+            [0, 0],
+            [0, 0],
+            [0, 0]
+        ],
         "bypass": [
             false,
             false
@@ -266,13 +273,6 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
         "mute": [
             false,
             false
-        ],
-        "fast_presets": [
-            [0, 0],
-            [0, 0],
-            [0, 0],
-            [0, 0],
-            [0, 0]
         ],
         "channels": [
             [ // Stereo
