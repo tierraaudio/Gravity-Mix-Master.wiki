@@ -224,6 +224,10 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                 "vu_value": 100,
                 "vu_peak": true
             }
+        ],
+        "vu": [
+            {"value": 100, "peak": true },
+            {"value": 90, "peak": false }
         ]
     }
 }
@@ -302,11 +306,26 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
             [parallel]
         ],
         "vu": [
-            {"value": 100, "peak": false },
-            {"value": 0, "peak": false },
-            {"value": 0, "peak": false },
-            {"value": 0, "peak": false },
-            {"value": 0, "peak": false }
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ],
+            [
+                {"value": 100, "peak": false },
+                {"value": 90, "peak": true }
+            ]           
         ]
     }
 }
