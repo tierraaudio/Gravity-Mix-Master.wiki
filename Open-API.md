@@ -250,61 +250,58 @@ Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel 
 {
     "command": "set-fullstate",
     "data": {
-        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "state": {
-            "operation_mode": 0,
-            "link_type": 0,
-            "active_channel": 0,
-            "bypass": [
-                 false,
-                 false
-            ],
-            "mute": [
-                 false,
-                 false
-            ],
-            "fast_presets": [
-                 0,
-                 1,
-                 3,
-                 0,
-                 2
-            ],
-            "channels": [
-                [ // Stereo
-                    [
-                        {None State},
-                        {A State},
-                        {B State},
-                        {C State}
-                    ]
-                ], 
-                [ // Dual
-                    [
-                        {None State},
-                        {A State},
-                        {B State},
-                        {C State}
-                    ],
-                    [
-                        {None State},
-                        {A State},
-                        {B State},
-                        {C State}
-                    ]
+        "operation_mode": 0,
+        "link_type": 0,
+        "active_channel": 0,
+        "bypass": [
+            false,
+            false
+        ],
+        "mute": [
+            false,
+            false
+        ],
+        "fast_presets": [
+            0,
+            1,
+            3,
+            0,
+            2
+        ],
+        "channels": [
+            [ // Stereo
+                [
+                    {None State},
+                    {A State},
+                    {B State},
+                    {C State}
+                ]
+            ], 
+            [ // Dual
+                [
+                    {None State},
+                    {A State},
+                    {B State},
+                    {C State}
                 ],
-                [ms],
-                [serial],
-                [parallel]
+                [
+                    {None State},
+                    {A State},
+                    {B State},
+                    {C State}
+                ]
             ],
-            "vu": [
-                {"value": 100, "peak": false },
-                {"value": 0, "peak": false },
-                {"value": 0, "peak": false },
-                {"value": 0, "peak": false },
-                {"value": 0, "peak": false }
-            ]
-        }
+            [ms],
+            [serial],
+            [parallel]
+        ],
+        "vu": [
+            {"value": 100, "peak": false },
+            {"value": 0, "peak": false },
+            {"value": 0, "peak": false },
+            {"value": 0, "peak": false },
+            {"value": 0, "peak": false }
+        ]
     }
 }
 ```
