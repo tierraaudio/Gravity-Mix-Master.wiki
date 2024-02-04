@@ -161,9 +161,12 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
     "command": "set-state",
     "data": {
         "operation_mode": 0,
-        "link_type": 0,
         "active_channel": 0,
-        "fast_presets": [0, 0],
+        "fast_presets": [
+            0,
+            0
+        ],
+        "link_type": 0,
         "bypass": [
             false,
             false
@@ -222,28 +225,6 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
                 "vu_mode": 0,
                 "vu_seconds": 2
             }
-        ],
-        "vu": [
-            [
-                {"value": 100, "peak": false },
-                {"value": 90, "peak": true }
-            ],
-            [
-                {"value": 100, "peak": false },
-                {"value": 90, "peak": true }
-            ],
-            [
-                {"value": 100, "peak": false },
-                {"value": 90, "peak": true }
-            ],
-            [
-                {"value": 100, "peak": false },
-                {"value": 90, "peak": true }
-            ],
-            [
-                {"value": 100, "peak": false },
-                {"value": 90, "peak": true }
-            ]           
         ]
     }
 }
@@ -253,6 +234,78 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
 * operation_mode: 0 = stereo | 1 = dual | 2 = ms | 3 = serial | 4 = parallel
 * link_type: 0 = absolute | 1 = relative | 2 = elastic
 * active_channel: 0 = left/mid/s1 | 1 = right/side/s2
+
+
+### 'set-channel'
+
+Envía al GMM o al Plugin el estado actual de un canal de audio para el _operation_mode + active_channel + fast_preset_ indicado.
+
+```json
+{
+    "command": "set-channel",
+    "data": {
+        "operation_mode": 0,
+        "channel": 0,
+        "fast_preset": 0,
+        "channel": [
+            {
+                "id": 0,
+                "role": "Left",
+                "name": "Channel 1",
+                "color": 16711680,
+                "threshold": 100,
+                "threshold_value": 0.0,
+                "threshold_bypass": false,
+                "threshold_resolution": 3,
+                "makeup": 0,
+                "makeup_value": 0.0,
+                "makeup_bypass": false,
+                "makeup_resolution": 3,
+                "auto_gr_active": false,
+                "auto_gr_value": 0.0,
+                "blend": 100,
+                "blend_bypass": false,
+                "blend_resolution": 3,
+                "attack": 0,
+                "attack_value": 30,
+                "release": 2,
+                "release_value": 1800.0,
+                "ratio": 0,
+                "ratio_value": "1:1.5",
+                "expander_active": false,
+                "expander_ratio": 0,
+                "expander_ratio_value": "1.5:1",
+                "knee": 2,
+                "filters_bypass": false,
+                "sc_ext": false,
+                "hpf_active": true,
+                "hpf_f": 10,
+                "hpf_f_value": 200.0,
+                "lpf_active": false,
+                "lpf_f": 125,
+                "lpf_f_value": 20000.0,
+                "notch_active": false,
+                "notch_f": 127,
+                "notch_f_value": 0.0,
+                "notch_f_left_value": 1000.0,
+                "notch_f_right_value": 20000.0,
+                "notch_g": 255,
+                "notch_g_value": -45.0,
+                "notch_q": 90,
+                "notch_q_value": 0.22,
+                "vu_mapping": 2,
+                "vu_mode": 0,
+                "vu_seconds": 2
+            }
+        ]
+    }
+}
+```
+
+**Valores posibles**
+* operation_mode: 0 = Stereo | 1 = Dual Mono | 2 = Mid/Side | 3 = Serial Mono | 4 = Parallel Mono
+* channel: 0 = Left/Mid/S1 | 1 = Right/Side/S2
+* fast_preset: 0 = None | 1 = A | 2 = B | 3 = C
 
 
 ### 'get-fullstate'
