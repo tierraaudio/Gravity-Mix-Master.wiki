@@ -57,7 +57,7 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 ```
 
 **Valores posibles**
-* sync_mode: 0 = None | 1 = Current Channel | 2 = All Channels.
+* sync_mode: 0 = None | 1 = Current (OM + CH + FP) | 2 = All Channels (OM * CH * FP).
 
 
 **Respuesta exitosa** (_GMM --> Plugin_)
