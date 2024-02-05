@@ -163,8 +163,11 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
         "operation_mode": 0,
         "active_channel": 0,
         "fast_presets": [
-            0,
-            0
+            [0,0],
+            [1,3],
+            [0,2],
+            [1,1],
+            [3,2]
         ],
         "link_type": 0,
         "bypass": [
