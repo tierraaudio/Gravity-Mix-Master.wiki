@@ -56,6 +56,10 @@ Inicia una nueva conexión desde un Plugin hacia el GMM. **NUNCA AL CONTRARIO**.
 }
 ```
 
+**Valores posibles**
+* sync_mode: 0 = None | 1 = Current Channel | 2 = All Channels.
+
+
 **Respuesta exitosa** (_GMM --> Plugin_)
 
 ```json
@@ -149,9 +153,6 @@ Solicita al GMM o al Plugin que le devuelva un comando 'set-state'.
 }
 ```
 
-**Valores opcionales**
-* mode: devuelve solo el status del modo indicado. Si no se indica este parámetro, devuelve el modo seleccionado.
-
 ### 'set-state'
 
 Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetros de audio.
@@ -240,47 +241,3 @@ Envía al GMM o al Plugin el estado actual del dispositivo a nivel de parámetro
 * channel: 0 = Left/Mid/S1 | 1 = Right/Side/S2
 * fast_preset: 0 = None | 1 = A | 2 = B | 3 = C
 * link_type: 0 = None | 1 = Absolute | 2 = Relative | 3 = Elastic
-
-### 'get-fullstate'
-
-Solicita al GMM o al Plugin que le devuelva un comando 'set-fullstate'.
-
-```json
-{
-    "command": "get-fullstate",
-    "data": {
-        "token": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    }
-}
-```
-
-### 'set-fullstate'
-
-Envía al GMM o al Plugin el estado **COMPLETO** actual del dispositivo a nivel de parámetros de audio. No envía datos del dispositivo (get-device) ni de su configuración (get-config).
-
-```json
-{
-    "command": "set-fullstate",
-    "data": {
-        "operation_mode": 0,
-        "active_channel": 0,
-        "fast_presets": [
-            [0, 0],
-            [0, 0],
-            [0, 0],
-            [0, 0],
-            [0, 0]
-        ],
-        "link_type": 0,
-        "bypass": [
-            false,
-            false
-        ],
-        "mute": [
-            false,
-            false
-        ],
-        "channels": []
-    }
-}
-```
